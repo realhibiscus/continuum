@@ -1,0 +1,222 @@
+[
+{
+"file": "Harpsichord_D3.ogg",
+"low": 0,
+"high": 39,
+"root": 38,
+"cents": 0,
+"scale": 100,
+"loop": [
+167374,
+170995
+],
+"pan": 0.0,
+"quiet": 6.8,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 22.9964,
+"sustain": 66.0,
+"release": 0.2251,
+"filter": 12086
+},
+{
+"file": "Harpsichord_G3.ogg",
+"low": 40,
+"high": 44,
+"root": 43,
+"cents": 0,
+"scale": 100,
+"loop": [
+82026,
+86528
+],
+"pan": 0.0,
+"quiet": 6.8,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 21.0027,
+"sustain": 100.0,
+"release": 0.2251,
+"filter": 12086
+},
+{
+"file": "Harpsichord_C4.ogg",
+"low": 45,
+"high": 48,
+"root": 48,
+"cents": 0,
+"scale": 100,
+"loop": [
+99441,
+102477
+],
+"pan": 0.0,
+"quiet": 6.8,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 21.0027,
+"sustain": 100.0,
+"release": 0.2251,
+"filter": 12086
+},
+{
+"file": "Harpsichord_F4.ogg",
+"low": 49,
+"high": 54,
+"root": 53,
+"cents": 0,
+"scale": 100,
+"loop": [
+47196,
+47448
+],
+"pan": 0.0,
+"quiet": 6.8,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 14.0014,
+"sustain": 100.0,
+"release": 0.2251,
+"filter": 12086
+},
+{
+"file": "Harpsichord_C5.ogg",
+"low": 55,
+"high": 61,
+"root": 60,
+"cents": 0,
+"scale": 100,
+"loop": [
+91398,
+93249
+],
+"pan": 0.0,
+"quiet": 6.8,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 19.9964,
+"sustain": 100.0,
+"release": 0.2251,
+"filter": 12086
+},
+{
+"file": "Harpsichord_F5.ogg",
+"low": 62,
+"high": 65,
+"root": 65,
+"cents": 0,
+"scale": 100,
+"loop": [
+36618,
+36997
+],
+"pan": 0.0,
+"quiet": 6.8,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 11.4982,
+"sustain": 100.0,
+"release": 0.2251,
+"filter": 12086
+},
+{
+"file": "Harpsichord_B5.ogg",
+"low": 66,
+"high": 71,
+"root": 71,
+"cents": 0,
+"scale": 100,
+"loop": [
+37383,
+39081
+],
+"pan": 0.0,
+"quiet": 6.8,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 9.9982,
+"sustain": 100.0,
+"release": 0.2251,
+"filter": 12086
+},
+{
+"file": "Harpsichord_F6.ogg",
+"low": 72,
+"high": 77,
+"root": 77,
+"cents": 0,
+"scale": 100,
+"loop": [
+30673,
+31873
+],
+"pan": 0.0,
+"quiet": 6.8,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 8.5002,
+"sustain": 100.0,
+"release": 0.2251,
+"filter": 12086
+},
+{
+"file": "Harpsichord_D7.ogg",
+"low": 78,
+"high": 86,
+"root": 86,
+"cents": 0,
+"scale": 100,
+"loop": [
+30172,
+30397
+],
+"pan": 0.0,
+"quiet": 6.8,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 7.0007,
+"sustain": 100.0,
+"release": 0.2251,
+"filter": 12086
+},
+{
+"file": "Harpsichord_B7.ogg",
+"low": 87,
+"high": 95,
+"root": 95,
+"cents": 0,
+"scale": 100,
+"loop": [
+20130,
+20576
+],
+"pan": 0.0,
+"quiet": 6.8,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 7.298,
+"sustain": 100.0,
+"release": 0.2251,
+"filter": 12086
+},
+{
+"file": "Harpsichord_C8.ogg",
+"low": 96,
+"high": 127,
+"root": 96,
+"cents": 0,
+"scale": 100,
+"loop": [
+35993,
+36753
+],
+"pan": 0.0,
+"quiet": 6.8,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 6.0002,
+"sustain": 100.0,
+"release": 0.2251,
+"filter": 12086
+}
+]

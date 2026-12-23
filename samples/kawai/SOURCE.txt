@@ -1,0 +1,10 @@
+Grand Piano, Kawai (sustains, round robin 1)
+From the Versilian Community Sample Library by Versilian Studios
+https://github.com/sgossner/VCSL
+Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+No credit is required.
+
+C3.wav is GPiano_sus_C3_v1_rr1_Player.wav (soft). C3_v2.wav is the louder v2 layer.
+The files are unmodified; only the names were shortened.
+
+The names are an octave low: C3.wav sounds middle C (MIDI 60).

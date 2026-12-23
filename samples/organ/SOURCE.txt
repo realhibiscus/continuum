@@ -1,0 +1,4 @@
+Extracted unmodified from "MS Basic.sf3", the sound set that ships with MuseScore 4
+(MuseScore_General_HQ). Released under the MIT licence; see LICENSE.md, which must
+stay with these files and with anything that includes them. zones.json says which
+recording plays which keys.

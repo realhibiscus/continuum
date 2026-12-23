@@ -1,0 +1,142 @@
+[
+{
+"file": "Celeste_D#4.ogg",
+"low": 0,
+"high": 72,
+"root": 63,
+"cents": 0,
+"scale": 100,
+"loop": [
+7894,
+8107
+],
+"pan": -0.3,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 3.5206,
+"sustain": 100.0,
+"release": 3.5004,
+"filter": 13500
+},
+{
+"file": "Celeste_A4.ogg",
+"low": 73,
+"high": 80,
+"root": 69,
+"cents": 10,
+"scale": 100,
+"loop": [
+7110,
+7336
+],
+"pan": -0.3,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 3.1602,
+"sustain": 100.0,
+"release": 3.2509,
+"filter": 13500
+},
+{
+"file": "Celeste_F#5.ogg",
+"low": 81,
+"high": 90,
+"root": 78,
+"cents": 13,
+"scale": 100,
+"loop": [
+9131,
+9355
+],
+"pan": -0.3,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 2.8008,
+"sustain": 100.0,
+"release": 2.8996,
+"filter": 13500
+},
+{
+"file": "Celeste_D#6.ogg",
+"low": 91,
+"high": 97,
+"root": 87,
+"cents": 10,
+"scale": 100,
+"loop": [
+6038,
+6251
+],
+"pan": -0.3,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 2.4005,
+"sustain": 100.0,
+"release": 2.5506,
+"filter": 13500
+},
+{
+"file": "Celeste_D#7.ogg",
+"low": 98,
+"high": 125,
+"root": 99,
+"cents": 10,
+"scale": 100,
+"loop": [
+10831,
+11204
+],
+"pan": -0.3,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 2.0,
+"sustain": 100.0,
+"release": 2.2,
+"filter": 13500
+},
+{
+"file": "Celeste_F#5.ogg",
+"low": 0,
+"high": 80,
+"root": 78,
+"cents": 1213,
+"scale": 100,
+"loop": [
+9131,
+9355
+],
+"pan": 0.3,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 2.8008,
+"sustain": 100.0,
+"release": 2.8996,
+"filter": 13500
+},
+{
+"file": "Celeste_D#7.ogg",
+"low": 81,
+"high": 113,
+"root": 99,
+"cents": 1210,
+"scale": 100,
+"loop": [
+10831,
+11204
+],
+"pan": 0.3,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 2.0,
+"sustain": 100.0,
+"release": 2.2,
+"filter": 13500
+}
+]

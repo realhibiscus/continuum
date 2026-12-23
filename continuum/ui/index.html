@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Continuum</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<section id="home" aria-label="Songs">
+  <div id="homein">
+    <div id="brand"><img src="wave.svg" alt=""><h1>Continuum</h1><p>Ambient Composition Workstation</p></div>
+    <div id="fresh">
+      <button id="newsong" class="main">New song</button>
+      <label>in <select id="newsig" aria-label="Time signature for the new song"></select></label>
+      <button id="bring">Open a MuseScore or MIDI file</button>
+      <button id="homeupdate" hidden title="A newer version is ready. Restarts Continuum.">Update Continuum</button>
+    </div>
+    <div id="lost" hidden></div>
+    <div id="shelfbar"><h2>Your songs</h2><input id="find" type="search" placeholder="Search" aria-label="Search your songs"><select id="sort" aria-label="Order"><option value="changed">Newest first</option><option value="name">By name</option><option value="seconds">Longest first</option></select></div>
+    <div id="songs"></div>
+    <p id="homesay" role="status"></p>
+  </div>
+</section>
+<header id="bar">
+  <div class="set">
+    <button id="tLibrary" class="tool" title="Library (Y)"><svg viewBox="0 0 20 20"><path d="M3 4h3v12H3zM8 4h3v12H8zM13.2 4.6l2.7-.7 2.6 11.7-2.7.6z"/></svg></button>
+    <button id="tSmart" class="tool" title="Smart Controls (B)"><svg viewBox="0 0 20 20"><path d="M10 3a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm0 2a5 5 0 0 1 .9.1V10H9.1V5.1A5 5 0 0 1 10 5z"/></svg></button>
+    <button id="tMix" class="tool" title="Mixer (X)"><svg viewBox="0 0 20 20"><path d="M4 3h2v6h1.500v3H6v5H4v-5H2.500V9H4zM9 3h2v2h1.500v3H11v9H9V8H7.500V5H9zM14 3h2v8h1.500v3H16v3h-2v-3h-1.500v-3H14z"/></svg></button>
+    <button id="tRoll" class="tool" title="Piano Roll (E or P)"><svg viewBox="0 0 20 20"><path d="M2 4h7v3H2zM8 9h8v3H8zM4 14h6v3H4z"/></svg></button>
+  </div>
+  <div class="set">
+    <button id="start" class="tool" title="Go to beginning (Enter)" aria-label="Go to beginning"><svg viewBox="0 0 20 20"><path d="M4 4h2v12H4zM16 4v12l-9-6z"/></svg></button>
+    <button id="play" class="tool" title="Play or stop (Space)" aria-label="Play"><svg viewBox="0 0 20 20"><path id="playicon" d="M5 3.5v13l11-6.5z"/></svg></button>
+    <button id="cycle" class="tool" title="Cycle: play round and round, and export a seamless loop (C)" aria-label="Cycle"><svg viewBox="0 0 20 20"><path d="M6 5h8a4 4 0 0 1 4 4v1h-2V9a2 2 0 0 0-2-2H6v2.5L2 6l4-3.5zM14 15H6a4 4 0 0 1-4-4v-1h2v1a2 2 0 0 0 2 2h8v-2.5l4 3.5-4 3.5z"/></svg></button>
+  </div>
+  <div id="lcd">
+    <div><output id="pos">1 . 1</output><small>Bar . Beat</small></div>
+    <div><output id="clock">0:00</output><small>Time</small></div>
+    <div><span><input id="bpm" type="number" min="20" max="240" aria-label="Tempo"><select id="tempomode" aria-label="Fixed or dynamic tempo" title="Dynamic lets the tempo change along the song"><option value="fixed">Fixed</option><option value="dynamic">Dynamic</option></select></span><small title="Quarter notes in a minute">Tempo</small></div>
+    <div><select id="sig" aria-label="Time signature"></select><small>Time sig.</small></div>
+    <div><select id="key" aria-label="Key"></select><small>Key</small></div>
+    <div><button id="eqopen" title="EQ of the selected track" aria-label="EQ" aria-expanded="false"><canvas id="eqmini"></canvas></button><small id="eqstate">EQ</small></div>
+  </div>
+  <div class="set"><button id="rec" class="tool" title="Record what you play on the computer keyboard or a MIDI keyboard (R)" aria-label="Record" aria-pressed="false"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="6"/></svg></button><button id="typing" class="tool" title="Play notes with the computer keyboard (Ctrl+K)" aria-label="Keyboard piano" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M2 5h16v11H2zm2 2v7h2.200v-3H5.500V7zm4 0v4h-.7v3h3v-3H9.600V7zm4 0v4h-.7v3h3V7z"/></svg></button><button id="panic" class="tool" title="Silence everything at once (.)" aria-label="Silence"><svg viewBox="0 0 20 20"><path d="M3 7.500h3.500L11 4v12l-4.500-3.500H3zM13 8l1-1 1.500 1.500L17 7l1 1-1.500 1.500L18 11l-1 1-1.500-1.500L14 12l-1-1 1.500-1.500z"/></svg></button><button id="metro" class="tool" title="Metronome (K). Right-click for its loudness and a count-in." aria-label="Metronome"><svg viewBox="0 0 20 20"><path d="M8 3h4l3 14H5zm1.5 2-1.8 8h2l3.4-7.4-.6-.6z"/></svg></button></div>
+  <label id="loud" title="How loud you hear it. Exports are not affected."><svg viewBox="0 0 20 20"><path d="M3 7.5h3.5L11 4v12l-4.500-3.500H3zM13 7a4 4 0 0 1 0 6z"/></svg><input type="range" id="master" min="0" max="1.5" step=".01" aria-label="Listening volume"><button id="level" title="Level of the whole song, before your listening volume. Red means it is too loud; click to clear." aria-label="Song level"><i></i><i></i></button></label>
+  <nav><button id="undo" title="Undo (Ctrl+Z)">Undo</button><button id="redo" title="Redo (Ctrl+Shift+Z)">Redo</button><button id="open" title="Back to your songs (Ctrl+O)">Songs</button><button id="save" title="Save (Ctrl+S). Ctrl+Shift+S saves a copy under another name.">Save</button><button id="export" title="Export (Ctrl+E)">Export</button><button id="more" title="Save as, notes about the song, shortcuts" aria-label="More">…</button></nav>
+</header>
+<div id="titlebar"><span><button id="update" class="main" hidden title="A newer version is ready. Restarts Continuum and opens this song again, with your unsaved changes.">Update</button></span><input id="name" aria-label="Song name" maxlength="80" spellcheck="false"><span id="ends"><span id="kept"></span><span id="status" role="status"></span></span></div>
+<div id="work">
+  <aside id="library" aria-label="Library"></aside>
+  <section id="arrange">
+    <div id="heads">
+      <div id="headtop"><button id="add" class="tool" title="New track (Ctrl+Alt+N)" aria-label="New track"><svg viewBox="0 0 20 20"><path d="M9 4h2v5h5v2h-5v5H9v-5H4V9h5z"/></svg></button><button id="curves" class="tool" title="Loud and soft: draw how loud each track is along the song (A)" aria-label="Loud and soft"><svg viewBox="0 0 20 20"><path d="M2 14.500 7 6l5 6 4-7 2 1.200-5.800 10L7 10l-3.200 5.500z"/></svg></button><span id="trackword">Tracks</span><select id="lane" hidden aria-label="Which curve to draw"></select><input type="range" id="zoomline" min="1.1" max="6.25" step=".01" aria-label="Zoom the tracks" title="Zoom. Also Ctrl+scroll."></div>
+      <div id="markhead" hidden>Markers</div>
+      <div id="tempohead" hidden>Tempo</div>
+      <div id="headview"><div id="headlist"></div></div>
+    </div>
+    <canvas id="line" tabindex="0" aria-label="Tracks area"></canvas>
+  </section>
+</div>
+<section id="editor">
+  <div id="grip" title="Drag to resize"></div>
+  <div id="rollpane">
+    <div id="inspect">
+      <div id="what"></div>
+      <div class="tools" role="group" aria-label="Tool">
+        <button id="pointer" title="Pointer: select, move and resize (1)"><svg viewBox="0 0 20 20"><path d="M5 2.500v13.500l3.600-3.300L11 18l2.300-1-2.400-5.100H16z"/></svg>Pointer</button>
+        <button id="pencil" title="Pencil: add notes (2). Holding Ctrl swaps to the other tool."><svg viewBox="0 0 20 20"><path d="M3 17l1-4L13.500 3.500l3 3L7 16z"/></svg>Pencil</button>
+      </div>
+      <label>Grid <select id="grid" title="Auto gets finer as you zoom in"><option value="auto">Auto</option><option value="4">1/1</option><option value="3">1/2 dotted</option><option value="2">1/2</option><option value="1.5">1/4 dotted</option><option value="1">1/4</option><option value="0.6666666666666666">1/4 triplet</option><option value=".75">1/8 dotted</option><option value=".5">1/8</option><option value="0.3333333333333333">1/8 triplet</option><option value=".375">1/16 dotted</option><option value=".25">1/16</option><option value="0.16666666666666666">1/16 triplet</option><option value=".125">1/32</option></select></label>
+      <label>Zoom <input type="range" id="zoomroll" min="1.1" max="6.25" step=".01" title="Also Ctrl+scroll over the notes"></label>
+      <label title="How hard notes are hit, from 1 to 127">Velocity <span class="both"><input type="range" id="vel" min="0.00787" max="1" step="any"><input type="number" id="velnum" min="1" max="127" aria-label="Velocity, 1 to 127"></span></label>
+      <div id="exact" hidden><label title="Counted in beats of the song; 1 is the very first">Start <input id="xstart" type="number" step="any"></label><label title="In beats">Length <input id="xlong" type="number" step="any" min="0"></label><label>Note <input id="xpitch" type="text" maxlength="4"></label></div>
+      <div class="pair"><button id="quantize" title="Move notes onto the grid (Q)">Quantize</button><button id="down" title="Down a semitone (Alt+Down). Shift for an octave.">−</button><button id="up" title="Up a semitone (Alt+Up). Shift for an octave.">+</button></div>
+      <div class="pair checks"><label class="check" title="Ctrl+G. Hold Ctrl while dragging to move freely."><input type="checkbox" id="snap" checked> Snap to grid</label><label class="check" title="New and moved notes go to the nearest note of the key"><input type="checkbox" id="lock"> In key</label></div>
+      <div class="pair"><button id="velshow" title="Shows how hard every note is hit, under the notes (V)">Velocities</button><button id="ghosts" title="Shows the notes of the other tracks behind these (G)">Other tracks</button></div>
+      <button id="change" title="Quantize with strength, humanise, reverse, make louder and more. Works on the selected notes, or the whole region.">Change notes…</button>
+      <label id="stylerow" hidden>Played <select id="style"><option value="held">Held</option><option value="answer">Bass first</option><option value="broken">Note by note</option></select></label>
+      <button id="allauto" hidden title="Every chord follows the melody again, including the ones you changed. Undo brings yours back.">Make all chords automatic</button>
+      <button id="chords" title="Listens to your melody and writes soft chords on their own track. You can change every one.">Auto chord</button>
+      <button id="strings" title="Writes a new strings track from the notes in this region. They are normal notes you can change.">Add strings from this part</button>
+      <button id="idea" title="Writes strings, broken chords, a bass, a second melody and more from what you have. You hear it before you keep it.">Suggest a part…</button>
+    </div>
+    <canvas id="roll" tabindex="0" aria-label="Piano Roll"></canvas>
+  </div>
+  <div id="smartpane"></div>
+  <div id="mixpane"></div>
+</section>
+<div id="eqbox" role="dialog" aria-label="EQ" hidden>
+  <div class="top"><b>EQ</b><span id="eqname"></span><span class="tabs"><button id="eq-auto" title="Works itself out from your notes and the other tracks">Auto</button><button id="eq-you" title="Stays exactly as you set it">Yours</button><button id="eq-off">Off</button></span><button id="eqshut" title="Close (Esc)" aria-label="Close">✕</button></div>
+  <canvas id="eqcurve" tabindex="0" aria-label="EQ curve"></canvas>
+  <div class="nums"><label>Frequency <input id="eqhz" type="number" min="20" max="18000"> Hz</label><label>Gain <input id="eqdb" type="number" min="-15" max="15" step=".5"> dB</label><label title="Or scroll over the picture">Width <input id="eqwide" type="number" min=".1" max="4" step=".1"></label><button id="eqcut">Remove point</button></div>
+  <p id="eqsay" role="status"></p>
+</div>
+<div id="tempobox" role="dialog" aria-labelledby="tempowhere" hidden>
+  <div class="top"><b id="tempowhere"></b><span id="temposay"></span><button id="temposhut" title="Close (Esc)" aria-label="Close">✕</button></div>
+  <div class="row"><input id="tempohere" type="number" min="20" max="240" aria-label="Tempo here"><input id="temposlide" type="range" min="30" max="180" step="1" aria-label="Tempo here"></div>
+  <div id="tempoway"><h3 id="tempofrom"></h3>
+    <div class="eases"><button id="ease-jump">Jump</button><button id="ease-straight">Straight</button><button id="ease-smooth">Smooth</button><button id="ease-late">Slow start</button><button id="ease-early">Slow end</button></div>
+    <canvas id="easecurve" aria-label="Tempo curve"></canvas><p id="easehint"></p></div>
+  <div class="row"><button id="tempoadd" title="Keeps this tempo here, so a curve can begin or end at this bar">Add a point here</button><button id="temponext" title="Goes to the next point"></button><button id="tempocut">Remove point</button></div>
+</div>
+<div id="chordbox" role="dialog" aria-label="Chord" hidden></div>
+<dialog id="dialog"></dialog>
+<input type="file" id="recording" aria-label="A recording" accept=".wav,.mp3,.ogg,.flac,.aif,.aiff,.m4a" hidden>
+<input type="file" id="file" aria-label="A score, MIDI file or song" accept=".mscz,.mscx,.musicxml,.mxl,.xml,.mid,.midi,.continuum" hidden>
+<script>const SETTINGS = {};</script>
+<script src="eq.js"></script>
+<script src="tempo.js"></script>
+<script src="edit.js"></script>
+<script src="chords.js"></script>
+<script src="parts.js"></script>
+<script src="audio.js"></script>
+<script src="app.js"></script>
+<script src="input.js"></script>
+<script src="mixer.js"></script>
+<script src="suggest.js"></script>
+<script src="files.js"></script>
+<script src="start.js"></script>
+</html>

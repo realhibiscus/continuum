@@ -1,0 +1,282 @@
+[
+{
+"file": "Clarinet_E4.ogg",
+"low": 0,
+"high": 53,
+"root": 52,
+"cents": -4,
+"scale": 100,
+"loop": [
+26055,
+27123
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+},
+{
+"file": "Clarinet_G#4.ogg",
+"low": 54,
+"high": 56,
+"root": 56,
+"cents": -13,
+"scale": 100,
+"loop": [
+30862,
+32549
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+},
+{
+"file": "Clarinet_B4.ogg",
+"low": 57,
+"high": 59,
+"root": 59,
+"cents": -9,
+"scale": 100,
+"loop": [
+15327,
+17460
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+},
+{
+"file": "Clarinet_C#5.ogg",
+"low": 60,
+"high": 62,
+"root": 61,
+"cents": -13,
+"scale": 100,
+"loop": [
+14070,
+14386
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+},
+{
+"file": "Clarinet_F5.ogg",
+"low": 63,
+"high": 65,
+"root": 65,
+"cents": -18,
+"scale": 100,
+"loop": [
+6475,
+7225
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+},
+{
+"file": "Clarinet_G#5.ogg",
+"low": 66,
+"high": 68,
+"root": 68,
+"cents": -1,
+"scale": 100,
+"loop": [
+9362,
+10105
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+},
+{
+"file": "Clarinet_A#5.ogg",
+"low": 69,
+"high": 70,
+"root": 70,
+"cents": -12,
+"scale": 100,
+"loop": [
+4010,
+4104
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+},
+{
+"file": "Clarinet_C6.ogg",
+"low": 71,
+"high": 72,
+"root": 72,
+"cents": -22,
+"scale": 100,
+"loop": [
+8814,
+9064
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+},
+{
+"file": "Clarinet_D6.ogg",
+"low": 73,
+"high": 74,
+"root": 74,
+"cents": -16,
+"scale": 100,
+"loop": [
+5866,
+6238
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+},
+{
+"file": "Clarinet_E6.ogg",
+"low": 75,
+"high": 76,
+"root": 76,
+"cents": -17,
+"scale": 100,
+"loop": [
+5193,
+5458
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+},
+{
+"file": "Clarinet_F#6.ogg",
+"low": 77,
+"high": 78,
+"root": 78,
+"cents": 11,
+"scale": 100,
+"loop": [
+1943,
+2003
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+},
+{
+"file": "Clarinet_G#6.ogg",
+"low": 79,
+"high": 80,
+"root": 80,
+"cents": -4,
+"scale": 100,
+"loop": [
+4078,
+4131
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+},
+{
+"file": "Clarinet_A#6.ogg",
+"low": 81,
+"high": 82,
+"root": 82,
+"cents": -12,
+"scale": 100,
+"loop": [
+3530,
+3671
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+},
+{
+"file": "Clarinet_C7.ogg",
+"low": 83,
+"high": 127,
+"root": 84,
+"cents": 4,
+"scale": 100,
+"loop": [
+3629,
+3798
+],
+"pan": 0.0,
+"quiet": 5.2,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.3001,
+"filter": 10223
+}
+]

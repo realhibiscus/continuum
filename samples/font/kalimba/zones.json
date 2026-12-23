@@ -1,0 +1,122 @@
+[
+{
+"file": "Kalimba_G4.ogg",
+"low": 0,
+"high": 56,
+"root": 55,
+"cents": 0,
+"scale": 100,
+"loop": [
+13876,
+15001
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 2.4005,
+"sustain": 100.0,
+"release": 4.0,
+"filter": 13500
+},
+{
+"file": "Kalimba_F5.ogg",
+"low": 57,
+"high": 65,
+"root": 65,
+"cents": 0,
+"scale": 100,
+"loop": [
+13993,
+15001
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 2.4005,
+"sustain": 100.0,
+"release": 4.0,
+"filter": 13500
+},
+{
+"file": "Kalimba_A5.ogg",
+"low": 66,
+"high": 69,
+"root": 69,
+"cents": 0,
+"scale": 100,
+"loop": [
+14000,
+15001
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 2.4005,
+"sustain": 100.0,
+"release": 4.0,
+"filter": 13500
+},
+{
+"file": "Kalimba_F6.ogg",
+"low": 70,
+"high": 78,
+"root": 77,
+"cents": 0,
+"scale": 100,
+"loop": [
+13990,
+15001
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 2.4005,
+"sustain": 100.0,
+"release": 4.0,
+"filter": 13500
+},
+{
+"file": "Kalimba_C7.ogg",
+"low": 79,
+"high": 84,
+"root": 84,
+"cents": 0,
+"scale": 100,
+"loop": [
+13989,
+15001
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 2.4005,
+"sustain": 100.0,
+"release": 4.0,
+"filter": 13500
+},
+{
+"file": "Kalimba_C8.ogg",
+"low": 85,
+"high": 127,
+"root": 96,
+"cents": 0,
+"scale": 100,
+"loop": [
+13990,
+15001
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 2.4005,
+"sustain": 100.0,
+"release": 4.0,
+"filter": 13500
+}
+]

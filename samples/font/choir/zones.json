@@ -1,0 +1,602 @@
+[
+{
+"file": "Ahh_Choir_D#3_L.ogg",
+"low": 0,
+"high": 39,
+"root": 39,
+"cents": 37,
+"scale": 100,
+"loop": [
+38712,
+65958
+],
+"pan": -1,
+"quiet": 6.8,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_D#3_R.ogg",
+"low": 0,
+"high": 39,
+"root": 39,
+"cents": 37,
+"scale": 100,
+"loop": [
+38712,
+65958
+],
+"pan": 1,
+"quiet": 6.8,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_F#3_L.ogg",
+"low": 40,
+"high": 42,
+"root": 42,
+"cents": 19,
+"scale": 100,
+"loop": [
+21521,
+73053
+],
+"pan": -1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_F#3_R.ogg",
+"low": 40,
+"high": 42,
+"root": 42,
+"cents": 19,
+"scale": 100,
+"loop": [
+21521,
+73053
+],
+"pan": 1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_G#3_L.ogg",
+"low": 43,
+"high": 45,
+"root": 45,
+"cents": 12,
+"scale": 100,
+"loop": [
+28992,
+89051
+],
+"pan": -1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_G#3_R.ogg",
+"low": 43,
+"high": 45,
+"root": 45,
+"cents": 12,
+"scale": 100,
+"loop": [
+28992,
+89051
+],
+"pan": 1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_C4_L.ogg",
+"low": 46,
+"high": 48,
+"root": 48,
+"cents": 20,
+"scale": 100,
+"loop": [
+45568,
+96481
+],
+"pan": -1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_C4_R.ogg",
+"low": 46,
+"high": 48,
+"root": 48,
+"cents": 20,
+"scale": 100,
+"loop": [
+45568,
+96481
+],
+"pan": 1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_D#4_L.ogg",
+"low": 49,
+"high": 51,
+"root": 51,
+"cents": 39,
+"scale": 100,
+"loop": [
+44077,
+100673
+],
+"pan": -1,
+"quiet": 8.0,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_D#4_R.ogg",
+"low": 49,
+"high": 51,
+"root": 51,
+"cents": 39,
+"scale": 100,
+"loop": [
+44077,
+100673
+],
+"pan": 1,
+"quiet": 8.0,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_F#4_L.ogg",
+"low": 52,
+"high": 54,
+"root": 54,
+"cents": 28,
+"scale": 100,
+"loop": [
+34198,
+97101
+],
+"pan": -1,
+"quiet": 8.0,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_F#4_R.ogg",
+"low": 52,
+"high": 54,
+"root": 54,
+"cents": 28,
+"scale": 100,
+"loop": [
+34198,
+97101
+],
+"pan": 1,
+"quiet": 8.0,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_A4_L.ogg",
+"low": 55,
+"high": 57,
+"root": 57,
+"cents": 33,
+"scale": 100,
+"loop": [
+29258,
+83485
+],
+"pan": -1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_A4_R.ogg",
+"low": 55,
+"high": 57,
+"root": 57,
+"cents": 33,
+"scale": 100,
+"loop": [
+29258,
+83485
+],
+"pan": 1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_C5_L.ogg",
+"low": 58,
+"high": 60,
+"root": 60,
+"cents": 12,
+"scale": 100,
+"loop": [
+41654,
+81848
+],
+"pan": -1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_C5_R.ogg",
+"low": 58,
+"high": 60,
+"root": 60,
+"cents": 12,
+"scale": 100,
+"loop": [
+41654,
+81848
+],
+"pan": 1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_D#5_L.ogg",
+"low": 61,
+"high": 63,
+"root": 63,
+"cents": 19,
+"scale": 100,
+"loop": [
+33664,
+78736
+],
+"pan": -1,
+"quiet": 2.8000000000000003,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_D#5_R.ogg",
+"low": 61,
+"high": 63,
+"root": 63,
+"cents": 19,
+"scale": 100,
+"loop": [
+33664,
+78736
+],
+"pan": 1,
+"quiet": 2.8000000000000003,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_F#5_L.ogg",
+"low": 64,
+"high": 66,
+"root": 66,
+"cents": 12,
+"scale": 100,
+"loop": [
+17951,
+88029
+],
+"pan": -1,
+"quiet": 8.8,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_F#5_R.ogg",
+"low": 64,
+"high": 66,
+"root": 66,
+"cents": 12,
+"scale": 100,
+"loop": [
+17951,
+88029
+],
+"pan": 1,
+"quiet": 8.8,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_A5_L.ogg",
+"low": 67,
+"high": 69,
+"root": 69,
+"cents": -3,
+"scale": 100,
+"loop": [
+21023,
+77588
+],
+"pan": -1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_A5_R.ogg",
+"low": 67,
+"high": 69,
+"root": 69,
+"cents": -3,
+"scale": 100,
+"loop": [
+21023,
+77588
+],
+"pan": 1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_C6_L.ogg",
+"low": 70,
+"high": 72,
+"root": 72,
+"cents": 3,
+"scale": 100,
+"loop": [
+17992,
+53127
+],
+"pan": -1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_C6_R.ogg",
+"low": 70,
+"high": 72,
+"root": 72,
+"cents": 3,
+"scale": 100,
+"loop": [
+17992,
+53127
+],
+"pan": 1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_D#6_L.ogg",
+"low": 73,
+"high": 75,
+"root": 75,
+"cents": 28,
+"scale": 100,
+"loop": [
+23488,
+73396
+],
+"pan": -1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_D#6_R.ogg",
+"low": 73,
+"high": 75,
+"root": 75,
+"cents": 28,
+"scale": 100,
+"loop": [
+23488,
+73396
+],
+"pan": 1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_F#6_L.ogg",
+"low": 76,
+"high": 78,
+"root": 78,
+"cents": 10,
+"scale": 100,
+"loop": [
+15002,
+55210
+],
+"pan": -1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_F#6_R.ogg",
+"low": 76,
+"high": 78,
+"root": 78,
+"cents": 10,
+"scale": 100,
+"loop": [
+15002,
+55210
+],
+"pan": 1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_A6_L.ogg",
+"low": 79,
+"high": 96,
+"root": 81,
+"cents": 14,
+"scale": 100,
+"loop": [
+26607,
+74266
+],
+"pan": -1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+},
+{
+"file": "Ahh_Choir_A6_R.ogg",
+"low": 79,
+"high": 96,
+"root": 81,
+"cents": 14,
+"scale": 100,
+"loop": [
+26607,
+74266
+],
+"pan": 1,
+"quiet": 5.6000000000000005,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.7004,
+"filter": 13500
+}
+]

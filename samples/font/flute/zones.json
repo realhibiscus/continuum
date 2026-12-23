@@ -1,0 +1,182 @@
+[
+{
+"file": "Flute_C#4.ogg",
+"low": 0,
+"high": 62,
+"root": 61,
+"cents": 0,
+"scale": 100,
+"loop": [
+29084,
+40192
+],
+"pan": 0.0,
+"quiet": 4.4,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 2.0,
+"sustain": 0.0,
+"release": 0.5,
+"filter": 11921
+},
+{
+"file": "Flute_E4.ogg",
+"low": 63,
+"high": 65,
+"root": 64,
+"cents": 11,
+"scale": 100,
+"loop": [
+31993,
+43009
+],
+"pan": 0.0,
+"quiet": 4.4,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 2.0,
+"sustain": 0.0,
+"release": 0.5,
+"filter": 11921
+},
+{
+"file": "Flute_G4.ogg",
+"low": 66,
+"high": 68,
+"root": 67,
+"cents": 0,
+"scale": 100,
+"loop": [
+28411,
+38401
+],
+"pan": 0.0,
+"quiet": 4.4,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 2.0,
+"sustain": 0.0,
+"release": 0.5,
+"filter": 11921
+},
+{
+"file": "Flute_B4.ogg",
+"low": 69,
+"high": 71,
+"root": 71,
+"cents": 2,
+"scale": 100,
+"loop": [
+16790,
+27137
+],
+"pan": 0.0,
+"quiet": 4.4,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 2.0,
+"sustain": 0.0,
+"release": 0.5,
+"filter": 11921
+},
+{
+"file": "Flute_D5.ogg",
+"low": 72,
+"high": 75,
+"root": 74,
+"cents": -10,
+"scale": 100,
+"loop": [
+44803,
+55297
+],
+"pan": 0.0,
+"quiet": 4.4,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 2.0,
+"sustain": 0.0,
+"release": 0.5,
+"filter": 11921
+},
+{
+"file": "Flute_F#5.ogg",
+"low": 76,
+"high": 78,
+"root": 78,
+"cents": -11,
+"scale": 100,
+"loop": [
+19435,
+29952
+],
+"pan": 0.0,
+"quiet": 4.4,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 2.0,
+"sustain": 0.0,
+"release": 0.5,
+"filter": 11921
+},
+{
+"file": "Flute_G#5.ogg",
+"low": 79,
+"high": 81,
+"root": 80,
+"cents": -11,
+"scale": 100,
+"loop": [
+11271,
+22016
+],
+"pan": 0.0,
+"quiet": 4.4,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 2.0,
+"sustain": 0.0,
+"release": 0.5,
+"filter": 11921
+},
+{
+"file": "Flute_C6.ogg",
+"low": 82,
+"high": 84,
+"root": 84,
+"cents": -21,
+"scale": 100,
+"loop": [
+22529,
+32513
+],
+"pan": 0.0,
+"quiet": 4.4,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 2.0,
+"sustain": 0.0,
+"release": 0.5,
+"filter": 11921
+},
+{
+"file": "Flute_F#6.ogg",
+"low": 85,
+"high": 127,
+"root": 90,
+"cents": -32,
+"scale": 100,
+"loop": [
+18767,
+29952
+],
+"pan": 0.0,
+"quiet": 4.4,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 2.0,
+"sustain": 0.0,
+"release": 0.5,
+"filter": 11921
+}
+]

@@ -1,0 +1,802 @@
+[
+{
+"file": "Celli_E1_v3L.ogg",
+"low": 37,
+"high": 41,
+"root": 40,
+"cents": 0,
+"scale": 100,
+"loop": [
+111751,
+278331
+],
+"pan": 1,
+"quiet": 4.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Celli_E1_v3R.ogg",
+"low": 37,
+"high": 41,
+"root": 40,
+"cents": 0,
+"scale": 100,
+"loop": [
+111751,
+278331
+],
+"pan": -1,
+"quiet": 4.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Celli_G1_v3L.ogg",
+"low": 42,
+"high": 44,
+"root": 43,
+"cents": 0,
+"scale": 100,
+"loop": [
+160146,
+332336
+],
+"pan": 1,
+"quiet": 4.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Celli_G1_v3R.ogg",
+"low": 42,
+"high": 44,
+"root": 43,
+"cents": 0,
+"scale": 100,
+"loop": [
+160146,
+332336
+],
+"pan": -1,
+"quiet": 4.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Celli_B1_v3L.ogg",
+"low": 45,
+"high": 48,
+"root": 47,
+"cents": 0,
+"scale": 100,
+"loop": [
+174223,
+324635
+],
+"pan": 1,
+"quiet": 6.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Celli_B1_v3R.ogg",
+"low": 45,
+"high": 48,
+"root": 47,
+"cents": 0,
+"scale": 100,
+"loop": [
+174223,
+324635
+],
+"pan": -1,
+"quiet": 6.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Celli_D2_v3L.ogg",
+"low": 49,
+"high": 51,
+"root": 50,
+"cents": 0,
+"scale": 100,
+"loop": [
+82417,
+283900
+],
+"pan": 1,
+"quiet": 4.8,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Celli_D2_v3R.ogg",
+"low": 49,
+"high": 51,
+"root": 50,
+"cents": 0,
+"scale": 100,
+"loop": [
+82417,
+283900
+],
+"pan": -1,
+"quiet": 4.8,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Celli_F2_v3L.ogg",
+"low": 52,
+"high": 53,
+"root": 53,
+"cents": 0,
+"scale": 100,
+"loop": [
+146856,
+299821
+],
+"pan": 1,
+"quiet": 3.6,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Celli_F2_v3R.ogg",
+"low": 52,
+"high": 53,
+"root": 53,
+"cents": 0,
+"scale": 100,
+"loop": [
+146856,
+299821
+],
+"pan": -1,
+"quiet": 3.6,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violas_G2_v2L.ogg",
+"low": 54,
+"high": 56,
+"root": 55,
+"cents": 0,
+"scale": 100,
+"loop": [
+307687,
+497094
+],
+"pan": 1,
+"quiet": 3.6,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violas_G2_v2R.ogg",
+"low": 54,
+"high": 56,
+"root": 55,
+"cents": 0,
+"scale": 100,
+"loop": [
+307687,
+497094
+],
+"pan": -1,
+"quiet": 3.6,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violas_B2_v2L.ogg",
+"low": 57,
+"high": 60,
+"root": 59,
+"cents": 0,
+"scale": 100,
+"loop": [
+139038,
+411249
+],
+"pan": 1,
+"quiet": 5.6000000000000005,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violas_B2_v2R.ogg",
+"low": 57,
+"high": 60,
+"root": 59,
+"cents": 0,
+"scale": 100,
+"loop": [
+139038,
+411249
+],
+"pan": -1,
+"quiet": 5.6000000000000005,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violas_D3_v2L.ogg",
+"low": 61,
+"high": 63,
+"root": 62,
+"cents": 0,
+"scale": 100,
+"loop": [
+197821,
+353646
+],
+"pan": 1,
+"quiet": 5.6000000000000005,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violas_D3_v2R.ogg",
+"low": 61,
+"high": 63,
+"root": 62,
+"cents": 0,
+"scale": 100,
+"loop": [
+197821,
+353646
+],
+"pan": -1,
+"quiet": 5.6000000000000005,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_F#3_v2L.ogg",
+"low": 64,
+"high": 67,
+"root": 66,
+"cents": 0,
+"scale": 100,
+"loop": [
+189190,
+323446
+],
+"pan": 1,
+"quiet": 1.2,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_F#3_v2R.ogg",
+"low": 64,
+"high": 67,
+"root": 66,
+"cents": 0,
+"scale": 100,
+"loop": [
+189190,
+323446
+],
+"pan": -1,
+"quiet": 1.2,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_A3_v2L.ogg",
+"low": 68,
+"high": 70,
+"root": 69,
+"cents": 0,
+"scale": 100,
+"loop": [
+59608,
+194327
+],
+"pan": 1,
+"quiet": 1.6,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_A3_v2R.ogg",
+"low": 68,
+"high": 70,
+"root": 69,
+"cents": 0,
+"scale": 100,
+"loop": [
+59608,
+194327
+],
+"pan": -1,
+"quiet": 1.6,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_C4_v2L.ogg",
+"low": 71,
+"high": 73,
+"root": 72,
+"cents": 0,
+"scale": 100,
+"loop": [
+65625,
+242078
+],
+"pan": 1,
+"quiet": 2.8000000000000003,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_C4_v2R.ogg",
+"low": 71,
+"high": 73,
+"root": 72,
+"cents": 0,
+"scale": 100,
+"loop": [
+65625,
+242078
+],
+"pan": -1,
+"quiet": 2.8000000000000003,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_E4_v2L.ogg",
+"low": 74,
+"high": 77,
+"root": 76,
+"cents": 0,
+"scale": 100,
+"loop": [
+66015,
+208536
+],
+"pan": 1,
+"quiet": 2.8000000000000003,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_E4_v2R.ogg",
+"low": 74,
+"high": 77,
+"root": 76,
+"cents": 0,
+"scale": 100,
+"loop": [
+66015,
+208536
+],
+"pan": -1,
+"quiet": 2.8000000000000003,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_G4_v2L.ogg",
+"low": 78,
+"high": 80,
+"root": 79,
+"cents": 0,
+"scale": 100,
+"loop": [
+71916,
+215433
+],
+"pan": 1,
+"quiet": 2.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_G4_v2R.ogg",
+"low": 78,
+"high": 80,
+"root": 79,
+"cents": 0,
+"scale": 100,
+"loop": [
+71916,
+215433
+],
+"pan": -1,
+"quiet": 2.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_B4_v2L.ogg",
+"low": 81,
+"high": 84,
+"root": 83,
+"cents": 0,
+"scale": 100,
+"loop": [
+159221,
+353860
+],
+"pan": 1,
+"quiet": 0.8,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_B4_v2R.ogg",
+"low": 81,
+"high": 84,
+"root": 83,
+"cents": 0,
+"scale": 100,
+"loop": [
+159221,
+353860
+],
+"pan": -1,
+"quiet": 0.8,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_D5_v1L.ogg",
+"low": 85,
+"high": 90,
+"root": 86,
+"cents": 0,
+"scale": 100,
+"loop": [
+84656,
+265835
+],
+"pan": 1,
+"quiet": 2.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_D5_v1R.ogg",
+"low": 85,
+"high": 90,
+"root": 86,
+"cents": 0,
+"scale": 100,
+"loop": [
+84656,
+265835
+],
+"pan": -1,
+"quiet": 2.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_D5_v1eL.ogg",
+"low": 91,
+"high": 96,
+"root": 92,
+"cents": 0,
+"scale": 100,
+"loop": [
+84643,
+265832
+],
+"pan": 1,
+"quiet": 0.8,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_D5_v1eR.ogg",
+"low": 91,
+"high": 96,
+"root": 92,
+"cents": 0,
+"scale": 100,
+"loop": [
+84643,
+265832
+],
+"pan": -1,
+"quiet": 0.8,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_D5_v1fL.ogg",
+"low": 97,
+"high": 127,
+"root": 98,
+"cents": 0,
+"scale": 100,
+"loop": [
+84667,
+265835
+],
+"pan": 1,
+"quiet": 0.8,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Violins_D5_v1fR.ogg",
+"low": 97,
+"high": 127,
+"root": 98,
+"cents": 0,
+"scale": 100,
+"loop": [
+84667,
+265835
+],
+"pan": -1,
+"quiet": 0.8,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Celli_C1_v3L.ogg",
+"low": 33,
+"high": 36,
+"root": 36,
+"cents": 0,
+"scale": 100,
+"loop": [
+201805,
+395913
+],
+"pan": 1,
+"quiet": 4.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Celli_C1_v3R.ogg",
+"low": 33,
+"high": 36,
+"root": 36,
+"cents": 0,
+"scale": 100,
+"loop": [
+201805,
+395913
+],
+"pan": -1,
+"quiet": 4.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Basses_E0_v3L.ogg",
+"low": 0,
+"high": 28,
+"root": 28,
+"cents": 0,
+"scale": 100,
+"loop": [
+54770,
+194168
+],
+"pan": 1,
+"quiet": 7.2,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Basses_E0_v3R.ogg",
+"low": 0,
+"high": 28,
+"root": 28,
+"cents": 0,
+"scale": 100,
+"loop": [
+54770,
+194168
+],
+"pan": -1,
+"quiet": 7.2,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Basses_F#0_v3L.ogg",
+"low": 29,
+"high": 32,
+"root": 30,
+"cents": 0,
+"scale": 100,
+"loop": [
+151559,
+372126
+],
+"pan": 1,
+"quiet": 4.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+},
+{
+"file": "Basses_F#0_v3R.ogg",
+"low": 29,
+"high": 32,
+"root": 30,
+"cents": 0,
+"scale": 100,
+"loop": [
+151559,
+372126
+],
+"pan": -1,
+"quiet": 4.0,
+"attack": 0.8001,
+"hold": 8.4708,
+"decay": 23.3039,
+"sustain": 98.4,
+"release": 5.499,
+"filter": 7823
+}
+]

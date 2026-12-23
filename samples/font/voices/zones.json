@@ -1,0 +1,142 @@
+[
+{
+"file": "Ohh_Voices_C4.ogg",
+"low": 0,
+"high": 53,
+"root": 48,
+"cents": 0,
+"scale": 100,
+"loop": [
+23105,
+35457
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.0204,
+"filter": 13500
+},
+{
+"file": "Ohh_Voices_F#4.ogg",
+"low": 54,
+"high": 59,
+"root": 54,
+"cents": 0,
+"scale": 100,
+"loop": [
+26026,
+41472
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.0204,
+"filter": 13500
+},
+{
+"file": "Ohh_Voices_C5.ogg",
+"low": 60,
+"high": 65,
+"root": 60,
+"cents": 0,
+"scale": 100,
+"loop": [
+26793,
+43464
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.0204,
+"filter": 13500
+},
+{
+"file": "Ohh_Voices_F#5.ogg",
+"low": 66,
+"high": 71,
+"root": 66,
+"cents": 0,
+"scale": 100,
+"loop": [
+45263,
+61687
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.0204,
+"filter": 13500
+},
+{
+"file": "Ohh_Voices_C6.ogg",
+"low": 72,
+"high": 77,
+"root": 72,
+"cents": 0,
+"scale": 100,
+"loop": [
+25364,
+41274
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.0204,
+"filter": 13500
+},
+{
+"file": "Ohh_Voices_F#6.ogg",
+"low": 78,
+"high": 83,
+"root": 78,
+"cents": 0,
+"scale": 100,
+"loop": [
+36096,
+47937
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.0204,
+"filter": 13500
+},
+{
+"file": "Ohh_Voices_C7.ogg",
+"low": 84,
+"high": 96,
+"root": 84,
+"cents": 0,
+"scale": 100,
+"loop": [
+23818,
+38671
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 1.0204,
+"filter": 13500
+}
+]

@@ -1,0 +1,202 @@
+[
+{
+"file": "Acoustic_Bass_E2.ogg",
+"low": 0,
+"high": 28,
+"root": 28,
+"cents": 0,
+"scale": 100,
+"loop": [
+76560,
+78701
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 1.5,
+"decay": 29.0071,
+"sustain": 100.0,
+"release": 0.4001,
+"filter": 12308
+},
+{
+"file": "Acoustic_Bass_F2.ogg",
+"low": 29,
+"high": 29,
+"root": 29,
+"cents": 0,
+"scale": 100,
+"loop": [
+90123,
+91133
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 1.2998,
+"decay": 25.0054,
+"sustain": 100.0,
+"release": 0.4001,
+"filter": 12308
+},
+{
+"file": "Acoustic_Bass_C3.ogg",
+"low": 30,
+"high": 36,
+"root": 36,
+"cents": 0,
+"scale": 100,
+"loop": [
+51742,
+52417
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 1.2002,
+"decay": 21.996,
+"sustain": 100.0,
+"release": 0.4001,
+"filter": 12308
+},
+{
+"file": "Acoustic_Bass_F3.ogg",
+"low": 37,
+"high": 41,
+"root": 41,
+"cents": 0,
+"scale": 100,
+"loop": [
+52903,
+53409
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 1.1,
+"decay": 17.0004,
+"sustain": 100.0,
+"release": 0.4001,
+"filter": 12308
+},
+{
+"file": "Acoustic_Bass_A#3.ogg",
+"low": 42,
+"high": 46,
+"root": 46,
+"cents": 0,
+"scale": 100,
+"loop": [
+43947,
+44705
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 1.0,
+"decay": 13.5011,
+"sustain": 100.0,
+"release": 0.4001,
+"filter": 12308
+},
+{
+"file": "Acoustic_Bass_F#4.ogg",
+"low": 47,
+"high": 50,
+"root": 54,
+"cents": 0,
+"scale": 100,
+"loop": [
+36227,
+36704
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 0.9002,
+"decay": 9.7981,
+"sustain": 100.0,
+"release": 0.4001,
+"filter": 12308
+},
+{
+"file": "Acoustic_Bass_F#4.ogg",
+"low": 51,
+"high": 54,
+"root": 54,
+"cents": 0,
+"scale": 100,
+"loop": [
+36227,
+36704
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 0.8001,
+"decay": 8.3013,
+"sustain": 100.0,
+"release": 0.4001,
+"filter": 12308
+},
+{
+"file": "Acoustic_Bass_C5.ogg",
+"low": 55,
+"high": 60,
+"root": 60,
+"cents": 0,
+"scale": 100,
+"loop": [
+42151,
+42657
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 0.6499,
+"decay": 8.2012,
+"sustain": 100.0,
+"release": 0.4001,
+"filter": 12308
+},
+{
+"file": "Acoustic_Bass_F#5.ogg",
+"low": 61,
+"high": 66,
+"root": 66,
+"cents": 0,
+"scale": 100,
+"loop": [
+37190,
+37667
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 0.55,
+"decay": 8.1023,
+"sustain": 100.0,
+"release": 0.4001,
+"filter": 12308
+},
+{
+"file": "Acoustic_Bass_C6.ogg",
+"low": 67,
+"high": 127,
+"root": 72,
+"cents": 0,
+"scale": 100,
+"loop": [
+24106,
+24696
+],
+"pan": 0.0,
+"quiet": 0.0,
+"attack": 0.001,
+"hold": 0.4501,
+"decay": 7.0007,
+"sustain": 100.0,
+"release": 0.4001,
+"filter": 12308
+}
+]

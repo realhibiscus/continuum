@@ -1,0 +1,142 @@
+[
+{
+"file": "French_Horns_A3.ogg",
+"low": 41,
+"high": 46,
+"root": 45,
+"cents": 0,
+"scale": 100,
+"loop": [
+38855,
+95853
+],
+"pan": 0.0,
+"quiet": 0.8,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 10438
+},
+{
+"file": "French_Horns_D#4.ogg",
+"low": 47,
+"high": 52,
+"root": 51,
+"cents": 0,
+"scale": 100,
+"loop": [
+41611,
+135206
+],
+"pan": 0.0,
+"quiet": 0.8,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 10438
+},
+{
+"file": "French_Horns_A4.ogg",
+"low": 53,
+"high": 58,
+"root": 57,
+"cents": 0,
+"scale": 100,
+"loop": [
+22154,
+79737
+],
+"pan": 0.0,
+"quiet": 0.8,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 10438
+},
+{
+"file": "French_Horns_D#5.ogg",
+"low": 59,
+"high": 64,
+"root": 63,
+"cents": 0,
+"scale": 100,
+"loop": [
+67304,
+160869
+],
+"pan": 0.0,
+"quiet": 0.8,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 10438
+},
+{
+"file": "French_Horns_A5.ogg",
+"low": 65,
+"high": 70,
+"root": 69,
+"cents": 0,
+"scale": 100,
+"loop": [
+36851,
+84204
+],
+"pan": 0.0,
+"quiet": 0.8,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 10438
+},
+{
+"file": "French_Horns_D#6.ogg",
+"low": 71,
+"high": 96,
+"root": 75,
+"cents": 0,
+"scale": 100,
+"loop": [
+23034,
+99197
+],
+"pan": 0.0,
+"quiet": 0.8,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 10438
+},
+{
+"file": "French_Horns_D#3.ogg",
+"low": 0,
+"high": 40,
+"root": 39,
+"cents": 0,
+"scale": 100,
+"loop": [
+45473,
+93048
+],
+"pan": 0.0,
+"quiet": 1.6,
+"attack": 0.01,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 10438
+}
+]

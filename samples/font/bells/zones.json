@@ -1,0 +1,102 @@
+[
+{
+"file": "Tubular_Bells_C7.ogg",
+"low": 0,
+"high": 66,
+"root": 84,
+"cents": -18,
+"scale": 100,
+"loop": [
+61072,
+62484
+],
+"pan": 0.0,
+"quiet": 1.6,
+"attack": 0.001,
+"hold": 0.008,
+"decay": 12.0003,
+"sustain": 100.0,
+"release": 19.9964,
+"filter": 13500
+},
+{
+"file": "Tubular_Bells_C7.ogg",
+"low": 67,
+"high": 75,
+"root": 84,
+"cents": -18,
+"scale": 100,
+"loop": [
+61072,
+62484
+],
+"pan": 0.0,
+"quiet": 1.6,
+"attack": 0.001,
+"hold": 0.008,
+"decay": 10.9031,
+"sustain": 100.0,
+"release": 16.0,
+"filter": 13500
+},
+{
+"file": "Tubular_Bells_C7.ogg",
+"low": 76,
+"high": 84,
+"root": 84,
+"cents": -18,
+"scale": 100,
+"loop": [
+61072,
+62484
+],
+"pan": 0.0,
+"quiet": 1.6,
+"attack": 0.001,
+"hold": 0.008,
+"decay": 9.0005,
+"sustain": 100.0,
+"release": 12.0003,
+"filter": 13500
+},
+{
+"file": "Tubular_Bells_C7.ogg",
+"low": 85,
+"high": 94,
+"root": 84,
+"cents": -18,
+"scale": 100,
+"loop": [
+61072,
+62484
+],
+"pan": 0.0,
+"quiet": 1.6,
+"attack": 0.001,
+"hold": 0.008,
+"decay": 7.0984,
+"sustain": 100.0,
+"release": 8.0,
+"filter": 13500
+},
+{
+"file": "Tubular_Bells_C7.ogg",
+"low": 95,
+"high": 108,
+"root": 84,
+"cents": -18,
+"scale": 100,
+"loop": [
+61072,
+62484
+],
+"pan": 0.0,
+"quiet": 1.6,
+"attack": 0.001,
+"hold": 0.008,
+"decay": 5.1994,
+"sustain": 100.0,
+"release": 4.0,
+"filter": 13500
+}
+]

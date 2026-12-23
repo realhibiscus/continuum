@@ -1,0 +1,8 @@
+Park Ambiences, by Thimras
+https://opengameart.org/content/park-ambiences
+Licence: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+No credit is required.
+
+Real recordings made in a public park in Adelaide, South Australia, in winter.
+Park birds.ogg, Park river.ogg and Park wind.ogg are the complete park_ambience_*.wav files,
+made louder and stored as Ogg Vorbis so they take 26 MB instead of 259 MB.

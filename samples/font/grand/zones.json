@@ -1,0 +1,3282 @@
+[
+{
+"file": "Piano_MF_Bv1_L_.ogg",
+"low": 12,
+"high": 24,
+"root": 23,
+"cents": -5,
+"scale": 100,
+"loop": [
+383950,
+537081
+],
+"pan": -1,
+"quiet": 8.24,
+"attack": 0.001,
+"hold": 8.6989,
+"decay": 60.2337,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_Bv1_R_.ogg",
+"low": 12,
+"high": 24,
+"root": 23,
+"cents": -5,
+"scale": 100,
+"loop": [
+383950,
+537081
+],
+"pan": 1,
+"quiet": 8.24,
+"attack": 0.001,
+"hold": 8.6989,
+"decay": 60.2337,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#0_L_.ogg",
+"low": 25,
+"high": 27,
+"root": 27,
+"cents": -5,
+"scale": 100,
+"loop": [
+397427,
+540185
+],
+"pan": -1,
+"quiet": 10.56,
+"attack": 0.001,
+"hold": 9.0109,
+"decay": 58.1148,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#0_R_.ogg",
+"low": 25,
+"high": 27,
+"root": 27,
+"cents": -5,
+"scale": 100,
+"loop": [
+397427,
+540185
+],
+"pan": 1,
+"quiet": 10.56,
+"attack": 0.001,
+"hold": 9.0109,
+"decay": 58.1148,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_F0_L_.ogg",
+"low": 28,
+"high": 30,
+"root": 29,
+"cents": -5,
+"scale": 100,
+"loop": [
+487341,
+611407
+],
+"pan": -1,
+"quiet": 10.76,
+"attack": 0.001,
+"hold": 10.998,
+"decay": 53.6312,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_F0_R_.ogg",
+"low": 28,
+"high": 30,
+"root": 29,
+"cents": -5,
+"scale": 100,
+"loop": [
+487341,
+611407
+],
+"pan": 1,
+"quiet": 10.76,
+"attack": 0.001,
+"hold": 10.998,
+"decay": 53.6312,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G0_L_.ogg",
+"low": 31,
+"high": 32,
+"root": 31,
+"cents": -5,
+"scale": 100,
+"loop": [
+396192,
+538604
+],
+"pan": -1,
+"quiet": 9.96,
+"attack": 0.001,
+"hold": 8.9797,
+"decay": 54.7581,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G0_R_.ogg",
+"low": 31,
+"high": 32,
+"root": 31,
+"cents": -5,
+"scale": 100,
+"loop": [
+396192,
+538604
+],
+"pan": 1,
+"quiet": 9.96,
+"attack": 0.001,
+"hold": 8.9797,
+"decay": 54.7581,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A0_L_.ogg",
+"low": 33,
+"high": 34,
+"root": 33,
+"cents": -5,
+"scale": 100,
+"loop": [
+528364,
+632825
+],
+"pan": -1,
+"quiet": 8.56,
+"attack": 0.001,
+"hold": 12.0003,
+"decay": 48.8685,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A0_R_.ogg",
+"low": 33,
+"high": 34,
+"root": 33,
+"cents": -5,
+"scale": 100,
+"loop": [
+528364,
+632825
+],
+"pan": 1,
+"quiet": 8.56,
+"attack": 0.001,
+"hold": 12.0003,
+"decay": 48.8685,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B0_L_.ogg",
+"low": 35,
+"high": 36,
+"root": 35,
+"cents": -5,
+"scale": 100,
+"loop": [
+507525,
+592391
+],
+"pan": -1,
+"quiet": 7.96,
+"attack": 0.001,
+"hold": 11.4982,
+"decay": 47.8905,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B0_R_.ogg",
+"low": 35,
+"high": 36,
+"root": 35,
+"cents": -5,
+"scale": 100,
+"loop": [
+507525,
+592391
+],
+"pan": 1,
+"quiet": 7.96,
+"attack": 0.001,
+"hold": 11.4982,
+"decay": 47.8905,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D1_L_.ogg",
+"low": 37,
+"high": 38,
+"root": 38,
+"cents": -5,
+"scale": 100,
+"loop": [
+402737,
+557117
+],
+"pan": -1,
+"quiet": 10.56,
+"attack": 0.001,
+"hold": 9.1314,
+"decay": 46.7696,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D1_R_.ogg",
+"low": 37,
+"high": 38,
+"root": 38,
+"cents": -5,
+"scale": 100,
+"loop": [
+402737,
+557117
+],
+"pan": 1,
+"quiet": 10.56,
+"attack": 0.001,
+"hold": 9.1314,
+"decay": 46.7696,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E1_L_.ogg",
+"low": 39,
+"high": 41,
+"root": 40,
+"cents": -5,
+"scale": 100,
+"loop": [
+419131,
+573421
+],
+"pan": -1,
+"quiet": 9.96,
+"attack": 0.001,
+"hold": 9.5027,
+"decay": 43.9665,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E1_R_.ogg",
+"low": 39,
+"high": 41,
+"root": 40,
+"cents": -5,
+"scale": 100,
+"loop": [
+419131,
+573421
+],
+"pan": 1,
+"quiet": 9.96,
+"attack": 0.001,
+"hold": 9.5027,
+"decay": 43.9665,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G1_L_.ogg",
+"low": 42,
+"high": 43,
+"root": 43,
+"cents": -5,
+"scale": 100,
+"loop": [
+442025,
+580590
+],
+"pan": -1,
+"quiet": 11.16,
+"attack": 0.001,
+"hold": 9.9982,
+"decay": 37.661,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G1_R_.ogg",
+"low": 42,
+"high": 43,
+"root": 43,
+"cents": -5,
+"scale": 100,
+"loop": [
+442025,
+580590
+],
+"pan": 1,
+"quiet": 11.16,
+"attack": 0.001,
+"hold": 9.9982,
+"decay": 37.661,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A1_L_.ogg",
+"low": 44,
+"high": 45,
+"root": 45,
+"cents": -5,
+"scale": 100,
+"loop": [
+359462,
+464262
+],
+"pan": -1,
+"quiet": 10.96,
+"attack": 0.001,
+"hold": 8.1492,
+"decay": 36.8221,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A1_R_.ogg",
+"low": 44,
+"high": 45,
+"root": 45,
+"cents": -5,
+"scale": 100,
+"loop": [
+359462,
+464262
+],
+"pan": 1,
+"quiet": 10.96,
+"attack": 0.001,
+"hold": 8.1492,
+"decay": 36.8221,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B1_L_.ogg",
+"low": 46,
+"high": 47,
+"root": 47,
+"cents": -5,
+"scale": 100,
+"loop": [
+328404,
+478112
+],
+"pan": -1,
+"quiet": 11.76,
+"attack": 0.001,
+"hold": 7.4513,
+"decay": 34.3166,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B1_R_.ogg",
+"low": 46,
+"high": 47,
+"root": 47,
+"cents": -5,
+"scale": 100,
+"loop": [
+328404,
+478112
+],
+"pan": 1,
+"quiet": 11.76,
+"attack": 0.001,
+"hold": 7.4513,
+"decay": 34.3166,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C2_L_.ogg",
+"low": 48,
+"high": 49,
+"root": 48,
+"cents": -5,
+"scale": 100,
+"loop": [
+406525,
+501474
+],
+"pan": -1,
+"quiet": 10.96,
+"attack": 0.001,
+"hold": 9.2215,
+"decay": 29.412,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C2_R_.ogg",
+"low": 48,
+"high": 49,
+"root": 48,
+"cents": -5,
+"scale": 100,
+"loop": [
+406525,
+501474
+],
+"pan": 1,
+"quiet": 10.96,
+"attack": 0.001,
+"hold": 9.2215,
+"decay": 29.412,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D2_L_.ogg",
+"low": 50,
+"high": 51,
+"root": 50,
+"cents": -5,
+"scale": 100,
+"loop": [
+319840,
+450885
+],
+"pan": -1,
+"quiet": 12.16,
+"attack": 0.001,
+"hold": 7.2518,
+"decay": 29.6851,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D2_R_.ogg",
+"low": 50,
+"high": 51,
+"root": 50,
+"cents": -5,
+"scale": 100,
+"loop": [
+319840,
+450885
+],
+"pan": 1,
+"quiet": 12.16,
+"attack": 0.001,
+"hold": 7.2518,
+"decay": 29.6851,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E2_L_.ogg",
+"low": 52,
+"high": 53,
+"root": 52,
+"cents": -5,
+"scale": 100,
+"loop": [
+354694,
+456792
+],
+"pan": -1,
+"quiet": 10.56,
+"attack": 0.001,
+"hold": 8.0417,
+"decay": 26.188,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E2_R_.ogg",
+"low": 52,
+"high": 53,
+"root": 52,
+"cents": -5,
+"scale": 100,
+"loop": [
+354694,
+456792
+],
+"pan": 1,
+"quiet": 10.56,
+"attack": 0.001,
+"hold": 8.0417,
+"decay": 26.188,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G2_L_.ogg",
+"low": 54,
+"high": 55,
+"root": 55,
+"cents": -5,
+"scale": 100,
+"loop": [
+347455,
+475960
+],
+"pan": -1,
+"quiet": 12.36,
+"attack": 0.001,
+"hold": 7.8808,
+"decay": 22.4063,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G2_R_.ogg",
+"low": 54,
+"high": 55,
+"root": 55,
+"cents": -5,
+"scale": 100,
+"loop": [
+347455,
+475960
+],
+"pan": 1,
+"quiet": 12.36,
+"attack": 0.001,
+"hold": 7.8808,
+"decay": 22.4063,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A2_L_.ogg",
+"low": 56,
+"high": 58,
+"root": 57,
+"cents": -5,
+"scale": 100,
+"loop": [
+351660,
+458996
+],
+"pan": -1,
+"quiet": 10.56,
+"attack": 0.001,
+"hold": 7.9677,
+"decay": 19.0493,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A2_R_.ogg",
+"low": 56,
+"high": 58,
+"root": 57,
+"cents": -5,
+"scale": 100,
+"loop": [
+351660,
+458996
+],
+"pan": 1,
+"quiet": 10.56,
+"attack": 0.001,
+"hold": 7.9677,
+"decay": 19.0493,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B2_L_.ogg",
+"low": 59,
+"high": 59,
+"root": 59,
+"cents": -5,
+"scale": 100,
+"loop": [
+229448,
+355770
+],
+"pan": -1,
+"quiet": 12.36,
+"attack": 0.001,
+"hold": 5.1994,
+"decay": 19.7439,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B2_R_.ogg",
+"low": 59,
+"high": 59,
+"root": 59,
+"cents": -5,
+"scale": 100,
+"loop": [
+229448,
+355770
+],
+"pan": 1,
+"quiet": 12.36,
+"attack": 0.001,
+"hold": 5.1994,
+"decay": 19.7439,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C3_L_.ogg",
+"low": 60,
+"high": 61,
+"root": 60,
+"cents": -5,
+"scale": 100,
+"loop": [
+240697,
+321804
+],
+"pan": -1,
+"quiet": 10.16,
+"attack": 0.001,
+"hold": 5.461,
+"decay": 19.0493,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C3_R_.ogg",
+"low": 60,
+"high": 61,
+"root": 60,
+"cents": -5,
+"scale": 100,
+"loop": [
+240697,
+321804
+],
+"pan": 1,
+"quiet": 10.16,
+"attack": 0.001,
+"hold": 5.461,
+"decay": 19.0493,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D3_L_.ogg",
+"low": 62,
+"high": 63,
+"root": 62,
+"cents": -5,
+"scale": 100,
+"loop": [
+284613,
+405891
+],
+"pan": -1,
+"quiet": 9.08,
+"attack": 0.001,
+"hold": 6.4494,
+"decay": 17.3677,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D3_R_.ogg",
+"low": 62,
+"high": 63,
+"root": 62,
+"cents": -5,
+"scale": 100,
+"loop": [
+284613,
+405891
+],
+"pan": 1,
+"quiet": 9.08,
+"attack": 0.001,
+"hold": 6.4494,
+"decay": 17.3677,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E3_L_.ogg",
+"low": 64,
+"high": 65,
+"root": 64,
+"cents": -5,
+"scale": 100,
+"loop": [
+266746,
+372034
+],
+"pan": -1,
+"quiet": 11.36,
+"attack": 0.001,
+"hold": 6.0489,
+"decay": 17.5087,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E3_R_.ogg",
+"low": 64,
+"high": 65,
+"root": 64,
+"cents": -5,
+"scale": 100,
+"loop": [
+266746,
+372034
+],
+"pan": 1,
+"quiet": 11.36,
+"attack": 0.001,
+"hold": 6.0489,
+"decay": 17.5087,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G3_L_.ogg",
+"low": 66,
+"high": 67,
+"root": 67,
+"cents": -5,
+"scale": 100,
+"loop": [
+248959,
+326755
+],
+"pan": -1,
+"quiet": 10.96,
+"attack": 0.001,
+"hold": 5.6405,
+"decay": 17.3677,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G3_R_.ogg",
+"low": 66,
+"high": 67,
+"root": 67,
+"cents": -5,
+"scale": 100,
+"loop": [
+248959,
+326755
+],
+"pan": 1,
+"quiet": 10.96,
+"attack": 0.001,
+"hold": 5.6405,
+"decay": 17.3677,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A3_L_.ogg",
+"low": 68,
+"high": 69,
+"root": 69,
+"cents": -5,
+"scale": 100,
+"loop": [
+213409,
+292239
+],
+"pan": -1,
+"quiet": 11.76,
+"attack": 0.001,
+"hold": 4.84,
+"decay": 17.089,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A3_R_.ogg",
+"low": 68,
+"high": 69,
+"root": 69,
+"cents": -5,
+"scale": 100,
+"loop": [
+213409,
+292239
+],
+"pan": 1,
+"quiet": 11.76,
+"attack": 0.001,
+"hold": 4.84,
+"decay": 17.089,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B3_L_.ogg",
+"low": 70,
+"high": 71,
+"root": 71,
+"cents": -5,
+"scale": 100,
+"loop": [
+176262,
+242680
+],
+"pan": -1,
+"quiet": 9.96,
+"attack": 0.001,
+"hold": 4.0,
+"decay": 17.7839,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B3_R_.ogg",
+"low": 70,
+"high": 71,
+"root": 71,
+"cents": -5,
+"scale": 100,
+"loop": [
+176262,
+242680
+],
+"pan": 1,
+"quiet": 9.96,
+"attack": 0.001,
+"hold": 4.0,
+"decay": 17.7839,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C4_L_.ogg",
+"low": 72,
+"high": 74,
+"root": 72,
+"cents": -5,
+"scale": 100,
+"loop": [
+130089,
+190562
+],
+"pan": -1,
+"quiet": 9.36,
+"attack": 0.001,
+"hold": 2.9502,
+"decay": 17.7839,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C4_R_.ogg",
+"low": 72,
+"high": 74,
+"root": 72,
+"cents": -5,
+"scale": 100,
+"loop": [
+130089,
+190562
+],
+"pan": 1,
+"quiet": 9.36,
+"attack": 0.001,
+"hold": 2.9502,
+"decay": 17.7839,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E4_L_.ogg",
+"low": 75,
+"high": 77,
+"root": 76,
+"cents": -5,
+"scale": 100,
+"loop": [
+180860,
+238046
+],
+"pan": -1,
+"quiet": 10.16,
+"attack": 0.001,
+"hold": 4.1006,
+"decay": 13.3846,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E4_R_.ogg",
+"low": 75,
+"high": 77,
+"root": 76,
+"cents": -5,
+"scale": 100,
+"loop": [
+180860,
+238046
+],
+"pan": 1,
+"quiet": 10.16,
+"attack": 0.001,
+"hold": 4.1006,
+"decay": 13.3846,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G4_L_.ogg",
+"low": 78,
+"high": 79,
+"root": 79,
+"cents": -5,
+"scale": 100,
+"loop": [
+221233,
+252977
+],
+"pan": -1,
+"quiet": 11.16,
+"attack": 0.001,
+"hold": 5.0193,
+"decay": 9.5082,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G4_R_.ogg",
+"low": 78,
+"high": 79,
+"root": 79,
+"cents": -5,
+"scale": 100,
+"loop": [
+221233,
+252977
+],
+"pan": 1,
+"quiet": 11.16,
+"attack": 0.001,
+"hold": 5.0193,
+"decay": 9.5082,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G#4_L_.ogg",
+"low": 80,
+"high": 81,
+"root": 80,
+"cents": -5,
+"scale": 100,
+"loop": [
+98410,
+138506
+],
+"pan": -1,
+"quiet": 12.88,
+"attack": 0.001,
+"hold": 2.2294,
+"decay": 12.1819,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G#4_R_.ogg",
+"low": 80,
+"high": 81,
+"root": 80,
+"cents": -5,
+"scale": 100,
+"loop": [
+98410,
+138506
+],
+"pan": 1,
+"quiet": 12.88,
+"attack": 0.001,
+"hold": 2.2294,
+"decay": 12.1819,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B4_L_.ogg",
+"low": 82,
+"high": 83,
+"root": 83,
+"cents": -5,
+"scale": 100,
+"loop": [
+148147,
+199836
+],
+"pan": -1,
+"quiet": 11.76,
+"attack": 0.001,
+"hold": 3.3597,
+"decay": 6.9604,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B4_R_.ogg",
+"low": 82,
+"high": 83,
+"root": 83,
+"cents": -5,
+"scale": 100,
+"loop": [
+148147,
+199836
+],
+"pan": 1,
+"quiet": 11.76,
+"attack": 0.001,
+"hold": 3.3597,
+"decay": 6.9604,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C#5_L_.ogg",
+"low": 84,
+"high": 86,
+"root": 85,
+"cents": -5,
+"scale": 100,
+"loop": [
+151492,
+171116
+],
+"pan": -1,
+"quiet": 11.36,
+"attack": 0.001,
+"hold": 3.4303,
+"decay": 6.4012,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C#5_R_.ogg",
+"low": 84,
+"high": 86,
+"root": 85,
+"cents": -5,
+"scale": 100,
+"loop": [
+151492,
+171116
+],
+"pan": 1,
+"quiet": 11.36,
+"attack": 0.001,
+"hold": 3.4303,
+"decay": 6.4012,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#5_L_.ogg",
+"low": 87,
+"high": 87,
+"root": 87,
+"cents": -5,
+"scale": 100,
+"loop": [
+139478,
+162264
+],
+"pan": -1,
+"quiet": 11.36,
+"attack": 0.001,
+"hold": 3.1602,
+"decay": 5.8395,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#5_R_.ogg",
+"low": 87,
+"high": 87,
+"root": 87,
+"cents": -5,
+"scale": 100,
+"loop": [
+139478,
+162264
+],
+"pan": 1,
+"quiet": 11.36,
+"attack": 0.001,
+"hold": 3.1602,
+"decay": 5.8395,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#5_L_.ogg",
+"low": 88,
+"high": 88,
+"root": 87,
+"cents": -5,
+"scale": 100,
+"loop": [
+139478,
+162264
+],
+"pan": -1,
+"quiet": 11.36,
+"attack": 0.001,
+"hold": 3.6008,
+"decay": 4.7623,
+"sustain": 100.0,
+"release": 21.0027,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#5_R_.ogg",
+"low": 88,
+"high": 88,
+"root": 87,
+"cents": -5,
+"scale": 100,
+"loop": [
+139478,
+162264
+],
+"pan": 1,
+"quiet": 11.36,
+"attack": 0.001,
+"hold": 3.6008,
+"decay": 4.7623,
+"sustain": 100.0,
+"release": 21.0027,
+"filter": 6237
+},
+{
+"file": "Piano_MF_F5_L_.ogg",
+"low": 89,
+"high": 90,
+"root": 89,
+"cents": -5,
+"scale": 100,
+"loop": [
+154905,
+177918
+],
+"pan": -1,
+"quiet": 10.36,
+"attack": 0.001,
+"hold": 3.5105,
+"decay": 4.4102,
+"sustain": 100.0,
+"release": 20.0079,
+"filter": 6237
+},
+{
+"file": "Piano_MF_F5_R_.ogg",
+"low": 89,
+"high": 90,
+"root": 89,
+"cents": -5,
+"scale": 100,
+"loop": [
+154905,
+177918
+],
+"pan": 1,
+"quiet": 10.36,
+"attack": 0.001,
+"hold": 3.5105,
+"decay": 4.4102,
+"sustain": 100.0,
+"release": 20.0079,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G5_L_.ogg",
+"low": 91,
+"high": 92,
+"root": 91,
+"cents": -5,
+"scale": 100,
+"loop": [
+100148,
+125909
+],
+"pan": -1,
+"quiet": 11.76,
+"attack": 0.001,
+"hold": 2.2697,
+"decay": 5.2234,
+"sustain": 100.0,
+"release": 18.0009,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G5_R_.ogg",
+"low": 91,
+"high": 92,
+"root": 91,
+"cents": -5,
+"scale": 100,
+"loop": [
+100148,
+125909
+],
+"pan": 1,
+"quiet": 11.76,
+"attack": 0.001,
+"hold": 2.2697,
+"decay": 5.2234,
+"sustain": 100.0,
+"release": 18.0009,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A5_L_.ogg",
+"low": 93,
+"high": 94,
+"root": 93,
+"cents": -5,
+"scale": 100,
+"loop": [
+98939,
+117103
+],
+"pan": -1,
+"quiet": 9.68,
+"attack": 0.001,
+"hold": 2.2397,
+"decay": 4.3269,
+"sustain": 100.0,
+"release": 15.9908,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A5_R_.ogg",
+"low": 93,
+"high": 94,
+"root": 93,
+"cents": -5,
+"scale": 100,
+"loop": [
+98939,
+117103
+],
+"pan": 1,
+"quiet": 9.68,
+"attack": 0.001,
+"hold": 2.2397,
+"decay": 4.3269,
+"sustain": 100.0,
+"release": 15.9908,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B5_L_.ogg",
+"low": 95,
+"high": 96,
+"root": 95,
+"cents": -5,
+"scale": 100,
+"loop": [
+96658,
+113312
+],
+"pan": -1,
+"quiet": 11.96,
+"attack": 0.001,
+"hold": 2.1899,
+"decay": 3.4722,
+"sustain": 100.0,
+"release": 14.0095,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B5_R_.ogg",
+"low": 95,
+"high": 96,
+"root": 95,
+"cents": -5,
+"scale": 100,
+"loop": [
+96658,
+113312
+],
+"pan": 1,
+"quiet": 11.96,
+"attack": 0.001,
+"hold": 2.1899,
+"decay": 3.4722,
+"sustain": 100.0,
+"release": 14.0095,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C#6_L_.ogg",
+"low": 97,
+"high": 98,
+"root": 97,
+"cents": -5,
+"scale": 100,
+"loop": [
+77014,
+90969
+],
+"pan": -1,
+"quiet": 12.36,
+"attack": 0.001,
+"hold": 1.7502,
+"decay": 3.4303,
+"sustain": 100.0,
+"release": 12.5969,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C#6_R_.ogg",
+"low": 97,
+"high": 98,
+"root": 97,
+"cents": -5,
+"scale": 100,
+"loop": [
+77014,
+90969
+],
+"pan": 1,
+"quiet": 12.36,
+"attack": 0.001,
+"hold": 1.7502,
+"decay": 3.4303,
+"sustain": 100.0,
+"release": 12.5969,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#6_L_.ogg",
+"low": 99,
+"high": 100,
+"root": 99,
+"cents": -5,
+"scale": 100,
+"loop": [
+98154,
+108919
+],
+"pan": -1,
+"quiet": 11.36,
+"attack": 0.001,
+"hold": 2.2294,
+"decay": 2.114,
+"sustain": 100.0,
+"release": 11.1902,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#6_R_.ogg",
+"low": 99,
+"high": 100,
+"root": 99,
+"cents": -5,
+"scale": 100,
+"loop": [
+98154,
+108919
+],
+"pan": 1,
+"quiet": 11.36,
+"attack": 0.001,
+"hold": 2.2294,
+"decay": 2.114,
+"sustain": 100.0,
+"release": 11.1902,
+"filter": 6237
+},
+{
+"file": "Piano_MF_F6_L_.ogg",
+"low": 101,
+"high": 102,
+"root": 101,
+"cents": -5,
+"scale": 100,
+"loop": [
+77463,
+87855
+],
+"pan": -1,
+"quiet": 11.56,
+"attack": 0.001,
+"hold": 1.7603,
+"decay": 2.114,
+"sustain": 100.0,
+"release": 9.8094,
+"filter": 6237
+},
+{
+"file": "Piano_MF_F6_R_.ogg",
+"low": 101,
+"high": 102,
+"root": 101,
+"cents": -5,
+"scale": 100,
+"loop": [
+77463,
+87855
+],
+"pan": 1,
+"quiet": 11.56,
+"attack": 0.001,
+"hold": 1.7603,
+"decay": 2.114,
+"sustain": 100.0,
+"release": 9.8094,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G6_L_.ogg",
+"low": 103,
+"high": 104,
+"root": 103,
+"cents": -5,
+"scale": 100,
+"loop": [
+82353,
+102744
+],
+"pan": -1,
+"quiet": 10.96,
+"attack": 0.001,
+"hold": 1.8704,
+"decay": 1.4423,
+"sustain": 100.0,
+"release": 8.6989,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G6_R_.ogg",
+"low": 103,
+"high": 104,
+"root": 103,
+"cents": -5,
+"scale": 100,
+"loop": [
+82353,
+102744
+],
+"pan": 1,
+"quiet": 10.96,
+"attack": 0.001,
+"hold": 1.8704,
+"decay": 1.4423,
+"sustain": 100.0,
+"release": 8.6989,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A6_L_.ogg",
+"low": 105,
+"high": 106,
+"root": 105,
+"cents": -5,
+"scale": 100,
+"loop": [
+88602,
+102814
+],
+"pan": -1,
+"quiet": 11.56,
+"attack": 0.001,
+"hold": 2.0104,
+"decay": 1.4004,
+"sustain": 100.0,
+"release": 7.5904,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A6_R_.ogg",
+"low": 105,
+"high": 106,
+"root": 105,
+"cents": -5,
+"scale": 100,
+"loop": [
+88602,
+102814
+],
+"pan": 1,
+"quiet": 11.56,
+"attack": 0.001,
+"hold": 2.0104,
+"decay": 1.4004,
+"sustain": 100.0,
+"release": 7.5904,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B6_L_.ogg",
+"low": 107,
+"high": 108,
+"root": 107,
+"cents": -5,
+"scale": 100,
+"loop": [
+91424,
+115677
+],
+"pan": -1,
+"quiet": 11.76,
+"attack": 0.001,
+"hold": 2.0705,
+"decay": 1.4004,
+"sustain": 100.0,
+"release": 6.5093,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B6_R_.ogg",
+"low": 107,
+"high": 108,
+"root": 107,
+"cents": -5,
+"scale": 100,
+"loop": [
+91424,
+115677
+],
+"pan": 1,
+"quiet": 11.76,
+"attack": 0.001,
+"hold": 2.0705,
+"decay": 1.4004,
+"sustain": 100.0,
+"release": 6.5093,
+"filter": 6237
+},
+{
+"file": "Piano_MF_Bv1_L_.ogg",
+"low": 12,
+"high": 24,
+"root": 23,
+"cents": -5,
+"scale": 100,
+"loop": [
+383950,
+537081
+],
+"pan": -1,
+"quiet": 13.280000000000001,
+"attack": 2.501,
+"hold": 8.6989,
+"decay": 60.2337,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_Bv1_R_.ogg",
+"low": 12,
+"high": 24,
+"root": 23,
+"cents": -5,
+"scale": 100,
+"loop": [
+383950,
+537081
+],
+"pan": 1,
+"quiet": 13.280000000000001,
+"attack": 2.501,
+"hold": 8.6989,
+"decay": 60.2337,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#0_L_.ogg",
+"low": 25,
+"high": 27,
+"root": 27,
+"cents": -5,
+"scale": 100,
+"loop": [
+397427,
+540185
+],
+"pan": -1,
+"quiet": 15.6,
+"attack": 2.501,
+"hold": 9.0109,
+"decay": 58.1148,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#0_R_.ogg",
+"low": 25,
+"high": 27,
+"root": 27,
+"cents": -5,
+"scale": 100,
+"loop": [
+397427,
+540185
+],
+"pan": 1,
+"quiet": 15.6,
+"attack": 2.501,
+"hold": 9.0109,
+"decay": 58.1148,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_F0_L_.ogg",
+"low": 28,
+"high": 30,
+"root": 29,
+"cents": -5,
+"scale": 100,
+"loop": [
+487341,
+611407
+],
+"pan": -1,
+"quiet": 15.8,
+"attack": 2.501,
+"hold": 10.998,
+"decay": 53.6312,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_F0_R_.ogg",
+"low": 28,
+"high": 30,
+"root": 29,
+"cents": -5,
+"scale": 100,
+"loop": [
+487341,
+611407
+],
+"pan": 1,
+"quiet": 15.8,
+"attack": 2.501,
+"hold": 10.998,
+"decay": 53.6312,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G0_L_.ogg",
+"low": 31,
+"high": 32,
+"root": 31,
+"cents": -5,
+"scale": 100,
+"loop": [
+396192,
+538604
+],
+"pan": -1,
+"quiet": 15.0,
+"attack": 2.501,
+"hold": 8.9797,
+"decay": 54.7581,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G0_R_.ogg",
+"low": 31,
+"high": 32,
+"root": 31,
+"cents": -5,
+"scale": 100,
+"loop": [
+396192,
+538604
+],
+"pan": 1,
+"quiet": 15.0,
+"attack": 2.501,
+"hold": 8.9797,
+"decay": 54.7581,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A0_L_.ogg",
+"low": 33,
+"high": 34,
+"root": 33,
+"cents": -5,
+"scale": 100,
+"loop": [
+528364,
+632825
+],
+"pan": -1,
+"quiet": 13.6,
+"attack": 2.501,
+"hold": 12.0003,
+"decay": 48.8685,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A0_R_.ogg",
+"low": 33,
+"high": 34,
+"root": 33,
+"cents": -5,
+"scale": 100,
+"loop": [
+528364,
+632825
+],
+"pan": 1,
+"quiet": 13.6,
+"attack": 2.501,
+"hold": 12.0003,
+"decay": 48.8685,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B0_L_.ogg",
+"low": 35,
+"high": 36,
+"root": 35,
+"cents": -5,
+"scale": 100,
+"loop": [
+507525,
+592391
+],
+"pan": -1,
+"quiet": 13.0,
+"attack": 2.501,
+"hold": 11.4982,
+"decay": 47.8905,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B0_R_.ogg",
+"low": 35,
+"high": 36,
+"root": 35,
+"cents": -5,
+"scale": 100,
+"loop": [
+507525,
+592391
+],
+"pan": 1,
+"quiet": 13.0,
+"attack": 2.501,
+"hold": 11.4982,
+"decay": 47.8905,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D1_L_.ogg",
+"low": 37,
+"high": 38,
+"root": 38,
+"cents": -5,
+"scale": 100,
+"loop": [
+402737,
+557117
+],
+"pan": -1,
+"quiet": 15.6,
+"attack": 2.501,
+"hold": 9.1314,
+"decay": 46.7696,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D1_R_.ogg",
+"low": 37,
+"high": 38,
+"root": 38,
+"cents": -5,
+"scale": 100,
+"loop": [
+402737,
+557117
+],
+"pan": 1,
+"quiet": 15.6,
+"attack": 2.501,
+"hold": 9.1314,
+"decay": 46.7696,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E1_L_.ogg",
+"low": 39,
+"high": 41,
+"root": 40,
+"cents": -5,
+"scale": 100,
+"loop": [
+419131,
+573421
+],
+"pan": -1,
+"quiet": 15.0,
+"attack": 2.501,
+"hold": 9.5027,
+"decay": 43.9665,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E1_R_.ogg",
+"low": 39,
+"high": 41,
+"root": 40,
+"cents": -5,
+"scale": 100,
+"loop": [
+419131,
+573421
+],
+"pan": 1,
+"quiet": 15.0,
+"attack": 2.501,
+"hold": 9.5027,
+"decay": 43.9665,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G1_L_.ogg",
+"low": 42,
+"high": 43,
+"root": 43,
+"cents": -5,
+"scale": 100,
+"loop": [
+442025,
+580590
+],
+"pan": -1,
+"quiet": 16.2,
+"attack": 2.501,
+"hold": 9.9982,
+"decay": 37.661,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G1_R_.ogg",
+"low": 42,
+"high": 43,
+"root": 43,
+"cents": -5,
+"scale": 100,
+"loop": [
+442025,
+580590
+],
+"pan": 1,
+"quiet": 16.2,
+"attack": 2.501,
+"hold": 9.9982,
+"decay": 37.661,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A1_L_.ogg",
+"low": 44,
+"high": 45,
+"root": 45,
+"cents": -5,
+"scale": 100,
+"loop": [
+359462,
+464262
+],
+"pan": -1,
+"quiet": 16.0,
+"attack": 2.501,
+"hold": 8.1492,
+"decay": 36.8221,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A1_R_.ogg",
+"low": 44,
+"high": 45,
+"root": 45,
+"cents": -5,
+"scale": 100,
+"loop": [
+359462,
+464262
+],
+"pan": 1,
+"quiet": 16.0,
+"attack": 2.501,
+"hold": 8.1492,
+"decay": 36.8221,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B1_L_.ogg",
+"low": 46,
+"high": 47,
+"root": 47,
+"cents": -5,
+"scale": 100,
+"loop": [
+328404,
+478112
+],
+"pan": -1,
+"quiet": 16.8,
+"attack": 2.501,
+"hold": 7.4513,
+"decay": 34.3166,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B1_R_.ogg",
+"low": 46,
+"high": 47,
+"root": 47,
+"cents": -5,
+"scale": 100,
+"loop": [
+328404,
+478112
+],
+"pan": 1,
+"quiet": 16.8,
+"attack": 2.501,
+"hold": 7.4513,
+"decay": 34.3166,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C2_L_.ogg",
+"low": 48,
+"high": 49,
+"root": 48,
+"cents": -5,
+"scale": 100,
+"loop": [
+406525,
+501474
+],
+"pan": -1,
+"quiet": 16.0,
+"attack": 2.501,
+"hold": 9.2215,
+"decay": 29.412,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C2_R_.ogg",
+"low": 48,
+"high": 49,
+"root": 48,
+"cents": -5,
+"scale": 100,
+"loop": [
+406525,
+501474
+],
+"pan": 1,
+"quiet": 16.0,
+"attack": 2.501,
+"hold": 9.2215,
+"decay": 29.412,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D2_L_.ogg",
+"low": 50,
+"high": 51,
+"root": 50,
+"cents": -5,
+"scale": 100,
+"loop": [
+319840,
+450885
+],
+"pan": -1,
+"quiet": 17.2,
+"attack": 2.501,
+"hold": 7.2518,
+"decay": 29.6851,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D2_R_.ogg",
+"low": 50,
+"high": 51,
+"root": 50,
+"cents": -5,
+"scale": 100,
+"loop": [
+319840,
+450885
+],
+"pan": 1,
+"quiet": 17.2,
+"attack": 2.501,
+"hold": 7.2518,
+"decay": 29.6851,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E2_L_.ogg",
+"low": 52,
+"high": 53,
+"root": 52,
+"cents": -5,
+"scale": 100,
+"loop": [
+354694,
+456792
+],
+"pan": -1,
+"quiet": 15.6,
+"attack": 2.501,
+"hold": 8.0417,
+"decay": 26.188,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E2_R_.ogg",
+"low": 52,
+"high": 53,
+"root": 52,
+"cents": -5,
+"scale": 100,
+"loop": [
+354694,
+456792
+],
+"pan": 1,
+"quiet": 15.6,
+"attack": 2.501,
+"hold": 8.0417,
+"decay": 26.188,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G2_L_.ogg",
+"low": 54,
+"high": 55,
+"root": 55,
+"cents": -5,
+"scale": 100,
+"loop": [
+347455,
+475960
+],
+"pan": -1,
+"quiet": 17.400000000000002,
+"attack": 2.501,
+"hold": 7.8808,
+"decay": 22.4063,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G2_R_.ogg",
+"low": 54,
+"high": 55,
+"root": 55,
+"cents": -5,
+"scale": 100,
+"loop": [
+347455,
+475960
+],
+"pan": 1,
+"quiet": 17.400000000000002,
+"attack": 2.501,
+"hold": 7.8808,
+"decay": 22.4063,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A2_L_.ogg",
+"low": 56,
+"high": 58,
+"root": 57,
+"cents": -5,
+"scale": 100,
+"loop": [
+351660,
+458996
+],
+"pan": -1,
+"quiet": 15.6,
+"attack": 2.501,
+"hold": 7.9677,
+"decay": 19.0493,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A2_R_.ogg",
+"low": 56,
+"high": 58,
+"root": 57,
+"cents": -5,
+"scale": 100,
+"loop": [
+351660,
+458996
+],
+"pan": 1,
+"quiet": 15.6,
+"attack": 2.501,
+"hold": 7.9677,
+"decay": 19.0493,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B2_L_.ogg",
+"low": 59,
+"high": 59,
+"root": 59,
+"cents": -5,
+"scale": 100,
+"loop": [
+229448,
+355770
+],
+"pan": -1,
+"quiet": 17.400000000000002,
+"attack": 2.501,
+"hold": 5.1994,
+"decay": 19.7439,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B2_R_.ogg",
+"low": 59,
+"high": 59,
+"root": 59,
+"cents": -5,
+"scale": 100,
+"loop": [
+229448,
+355770
+],
+"pan": 1,
+"quiet": 17.400000000000002,
+"attack": 2.501,
+"hold": 5.1994,
+"decay": 19.7439,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C3_L_.ogg",
+"low": 60,
+"high": 61,
+"root": 60,
+"cents": -5,
+"scale": 100,
+"loop": [
+240697,
+321804
+],
+"pan": -1,
+"quiet": 15.200000000000001,
+"attack": 2.501,
+"hold": 5.461,
+"decay": 19.0493,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C3_R_.ogg",
+"low": 60,
+"high": 61,
+"root": 60,
+"cents": -5,
+"scale": 100,
+"loop": [
+240697,
+321804
+],
+"pan": 1,
+"quiet": 15.200000000000001,
+"attack": 2.501,
+"hold": 5.461,
+"decay": 19.0493,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D3_L_.ogg",
+"low": 62,
+"high": 63,
+"root": 62,
+"cents": -5,
+"scale": 100,
+"loop": [
+284613,
+405891
+],
+"pan": -1,
+"quiet": 14.120000000000001,
+"attack": 2.501,
+"hold": 6.4494,
+"decay": 17.3677,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D3_R_.ogg",
+"low": 62,
+"high": 63,
+"root": 62,
+"cents": -5,
+"scale": 100,
+"loop": [
+284613,
+405891
+],
+"pan": 1,
+"quiet": 14.120000000000001,
+"attack": 2.501,
+"hold": 6.4494,
+"decay": 17.3677,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E3_L_.ogg",
+"low": 64,
+"high": 65,
+"root": 64,
+"cents": -5,
+"scale": 100,
+"loop": [
+266746,
+372034
+],
+"pan": -1,
+"quiet": 16.4,
+"attack": 2.501,
+"hold": 6.0489,
+"decay": 17.5087,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E3_R_.ogg",
+"low": 64,
+"high": 65,
+"root": 64,
+"cents": -5,
+"scale": 100,
+"loop": [
+266746,
+372034
+],
+"pan": 1,
+"quiet": 16.4,
+"attack": 2.501,
+"hold": 6.0489,
+"decay": 17.5087,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G3_L_.ogg",
+"low": 66,
+"high": 67,
+"root": 67,
+"cents": -5,
+"scale": 100,
+"loop": [
+248959,
+326755
+],
+"pan": -1,
+"quiet": 16.0,
+"attack": 2.501,
+"hold": 5.6405,
+"decay": 17.3677,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G3_R_.ogg",
+"low": 66,
+"high": 67,
+"root": 67,
+"cents": -5,
+"scale": 100,
+"loop": [
+248959,
+326755
+],
+"pan": 1,
+"quiet": 16.0,
+"attack": 2.501,
+"hold": 5.6405,
+"decay": 17.3677,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A3_L_.ogg",
+"low": 68,
+"high": 69,
+"root": 69,
+"cents": -5,
+"scale": 100,
+"loop": [
+213409,
+292239
+],
+"pan": -1,
+"quiet": 16.8,
+"attack": 2.501,
+"hold": 4.84,
+"decay": 17.089,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A3_R_.ogg",
+"low": 68,
+"high": 69,
+"root": 69,
+"cents": -5,
+"scale": 100,
+"loop": [
+213409,
+292239
+],
+"pan": 1,
+"quiet": 16.8,
+"attack": 2.501,
+"hold": 4.84,
+"decay": 17.089,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B3_L_.ogg",
+"low": 70,
+"high": 71,
+"root": 71,
+"cents": -5,
+"scale": 100,
+"loop": [
+176262,
+242680
+],
+"pan": -1,
+"quiet": 15.0,
+"attack": 2.501,
+"hold": 4.0,
+"decay": 17.7839,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B3_R_.ogg",
+"low": 70,
+"high": 71,
+"root": 71,
+"cents": -5,
+"scale": 100,
+"loop": [
+176262,
+242680
+],
+"pan": 1,
+"quiet": 15.0,
+"attack": 2.501,
+"hold": 4.0,
+"decay": 17.7839,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C4_L_.ogg",
+"low": 72,
+"high": 74,
+"root": 72,
+"cents": -5,
+"scale": 100,
+"loop": [
+130089,
+190562
+],
+"pan": -1,
+"quiet": 14.4,
+"attack": 2.501,
+"hold": 2.9502,
+"decay": 17.7839,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C4_R_.ogg",
+"low": 72,
+"high": 74,
+"root": 72,
+"cents": -5,
+"scale": 100,
+"loop": [
+130089,
+190562
+],
+"pan": 1,
+"quiet": 14.4,
+"attack": 2.501,
+"hold": 2.9502,
+"decay": 17.7839,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E4_L_.ogg",
+"low": 75,
+"high": 77,
+"root": 76,
+"cents": -5,
+"scale": 100,
+"loop": [
+180860,
+238046
+],
+"pan": -1,
+"quiet": 15.200000000000001,
+"attack": 2.501,
+"hold": 4.1006,
+"decay": 13.3846,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_E4_R_.ogg",
+"low": 75,
+"high": 77,
+"root": 76,
+"cents": -5,
+"scale": 100,
+"loop": [
+180860,
+238046
+],
+"pan": 1,
+"quiet": 15.200000000000001,
+"attack": 2.501,
+"hold": 4.1006,
+"decay": 13.3846,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G4_L_.ogg",
+"low": 78,
+"high": 79,
+"root": 79,
+"cents": -5,
+"scale": 100,
+"loop": [
+221233,
+252977
+],
+"pan": -1,
+"quiet": 16.2,
+"attack": 2.501,
+"hold": 5.0193,
+"decay": 9.5082,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G4_R_.ogg",
+"low": 78,
+"high": 79,
+"root": 79,
+"cents": -5,
+"scale": 100,
+"loop": [
+221233,
+252977
+],
+"pan": 1,
+"quiet": 16.2,
+"attack": 2.501,
+"hold": 5.0193,
+"decay": 9.5082,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G#4_L_.ogg",
+"low": 80,
+"high": 81,
+"root": 80,
+"cents": -5,
+"scale": 100,
+"loop": [
+98410,
+138506
+],
+"pan": -1,
+"quiet": 17.92,
+"attack": 2.501,
+"hold": 2.2294,
+"decay": 12.1819,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G#4_R_.ogg",
+"low": 80,
+"high": 81,
+"root": 80,
+"cents": -5,
+"scale": 100,
+"loop": [
+98410,
+138506
+],
+"pan": 1,
+"quiet": 17.92,
+"attack": 2.501,
+"hold": 2.2294,
+"decay": 12.1819,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B4_L_.ogg",
+"low": 82,
+"high": 83,
+"root": 83,
+"cents": -5,
+"scale": 100,
+"loop": [
+148147,
+199836
+],
+"pan": -1,
+"quiet": 16.8,
+"attack": 2.501,
+"hold": 3.3597,
+"decay": 6.9604,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B4_R_.ogg",
+"low": 82,
+"high": 83,
+"root": 83,
+"cents": -5,
+"scale": 100,
+"loop": [
+148147,
+199836
+],
+"pan": 1,
+"quiet": 16.8,
+"attack": 2.501,
+"hold": 3.3597,
+"decay": 6.9604,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C#5_L_.ogg",
+"low": 84,
+"high": 86,
+"root": 85,
+"cents": -5,
+"scale": 100,
+"loop": [
+151492,
+171116
+],
+"pan": -1,
+"quiet": 16.4,
+"attack": 2.501,
+"hold": 3.4303,
+"decay": 6.4012,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C#5_R_.ogg",
+"low": 84,
+"high": 86,
+"root": 85,
+"cents": -5,
+"scale": 100,
+"loop": [
+151492,
+171116
+],
+"pan": 1,
+"quiet": 16.4,
+"attack": 2.501,
+"hold": 3.4303,
+"decay": 6.4012,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#5_L_.ogg",
+"low": 87,
+"high": 87,
+"root": 87,
+"cents": -5,
+"scale": 100,
+"loop": [
+139478,
+162264
+],
+"pan": -1,
+"quiet": 16.4,
+"attack": 2.501,
+"hold": 3.1602,
+"decay": 5.8395,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#5_R_.ogg",
+"low": 87,
+"high": 87,
+"root": 87,
+"cents": -5,
+"scale": 100,
+"loop": [
+139478,
+162264
+],
+"pan": 1,
+"quiet": 16.4,
+"attack": 2.501,
+"hold": 3.1602,
+"decay": 5.8395,
+"sustain": 100.0,
+"release": 0.55,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#5_L_.ogg",
+"low": 88,
+"high": 88,
+"root": 87,
+"cents": -5,
+"scale": 100,
+"loop": [
+139478,
+162264
+],
+"pan": -1,
+"quiet": 13.6,
+"attack": 2.501,
+"hold": 3.6008,
+"decay": 4.7623,
+"sustain": 100.0,
+"release": 21.0027,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#5_R_.ogg",
+"low": 88,
+"high": 88,
+"root": 87,
+"cents": -5,
+"scale": 100,
+"loop": [
+139478,
+162264
+],
+"pan": 1,
+"quiet": 13.6,
+"attack": 2.501,
+"hold": 3.6008,
+"decay": 4.7623,
+"sustain": 100.0,
+"release": 21.0027,
+"filter": 6237
+},
+{
+"file": "Piano_MF_F5_L_.ogg",
+"low": 89,
+"high": 90,
+"root": 89,
+"cents": -5,
+"scale": 100,
+"loop": [
+154905,
+177918
+],
+"pan": -1,
+"quiet": 12.6,
+"attack": 2.501,
+"hold": 3.5105,
+"decay": 4.4102,
+"sustain": 100.0,
+"release": 20.0079,
+"filter": 6237
+},
+{
+"file": "Piano_MF_F5_R_.ogg",
+"low": 89,
+"high": 90,
+"root": 89,
+"cents": -5,
+"scale": 100,
+"loop": [
+154905,
+177918
+],
+"pan": 1,
+"quiet": 12.6,
+"attack": 2.501,
+"hold": 3.5105,
+"decay": 4.4102,
+"sustain": 100.0,
+"release": 20.0079,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G5_L_.ogg",
+"low": 91,
+"high": 92,
+"root": 91,
+"cents": -5,
+"scale": 100,
+"loop": [
+100148,
+125909
+],
+"pan": -1,
+"quiet": 14.0,
+"attack": 2.501,
+"hold": 2.2697,
+"decay": 5.2234,
+"sustain": 100.0,
+"release": 18.0009,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G5_R_.ogg",
+"low": 91,
+"high": 92,
+"root": 91,
+"cents": -5,
+"scale": 100,
+"loop": [
+100148,
+125909
+],
+"pan": 1,
+"quiet": 14.0,
+"attack": 2.501,
+"hold": 2.2697,
+"decay": 5.2234,
+"sustain": 100.0,
+"release": 18.0009,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A5_L_.ogg",
+"low": 93,
+"high": 94,
+"root": 93,
+"cents": -5,
+"scale": 100,
+"loop": [
+98939,
+117103
+],
+"pan": -1,
+"quiet": 11.92,
+"attack": 2.501,
+"hold": 2.2397,
+"decay": 4.3269,
+"sustain": 100.0,
+"release": 15.9908,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A5_R_.ogg",
+"low": 93,
+"high": 94,
+"root": 93,
+"cents": -5,
+"scale": 100,
+"loop": [
+98939,
+117103
+],
+"pan": 1,
+"quiet": 11.92,
+"attack": 2.501,
+"hold": 2.2397,
+"decay": 4.3269,
+"sustain": 100.0,
+"release": 15.9908,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B5_L_.ogg",
+"low": 95,
+"high": 96,
+"root": 95,
+"cents": -5,
+"scale": 100,
+"loop": [
+96658,
+113312
+],
+"pan": -1,
+"quiet": 14.200000000000001,
+"attack": 2.501,
+"hold": 2.1899,
+"decay": 3.4722,
+"sustain": 100.0,
+"release": 14.0095,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B5_R_.ogg",
+"low": 95,
+"high": 96,
+"root": 95,
+"cents": -5,
+"scale": 100,
+"loop": [
+96658,
+113312
+],
+"pan": 1,
+"quiet": 14.200000000000001,
+"attack": 2.501,
+"hold": 2.1899,
+"decay": 3.4722,
+"sustain": 100.0,
+"release": 14.0095,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C#6_L_.ogg",
+"low": 97,
+"high": 98,
+"root": 97,
+"cents": -5,
+"scale": 100,
+"loop": [
+77014,
+90969
+],
+"pan": -1,
+"quiet": 14.6,
+"attack": 2.501,
+"hold": 1.7502,
+"decay": 3.4303,
+"sustain": 100.0,
+"release": 12.5969,
+"filter": 6237
+},
+{
+"file": "Piano_MF_C#6_R_.ogg",
+"low": 97,
+"high": 98,
+"root": 97,
+"cents": -5,
+"scale": 100,
+"loop": [
+77014,
+90969
+],
+"pan": 1,
+"quiet": 14.6,
+"attack": 2.501,
+"hold": 1.7502,
+"decay": 3.4303,
+"sustain": 100.0,
+"release": 12.5969,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#6_L_.ogg",
+"low": 99,
+"high": 100,
+"root": 99,
+"cents": -5,
+"scale": 100,
+"loop": [
+98154,
+108919
+],
+"pan": -1,
+"quiet": 13.6,
+"attack": 2.501,
+"hold": 2.2294,
+"decay": 2.114,
+"sustain": 100.0,
+"release": 11.1902,
+"filter": 6237
+},
+{
+"file": "Piano_MF_D#6_R_.ogg",
+"low": 99,
+"high": 100,
+"root": 99,
+"cents": -5,
+"scale": 100,
+"loop": [
+98154,
+108919
+],
+"pan": 1,
+"quiet": 13.6,
+"attack": 2.501,
+"hold": 2.2294,
+"decay": 2.114,
+"sustain": 100.0,
+"release": 11.1902,
+"filter": 6237
+},
+{
+"file": "Piano_MF_F6_L_.ogg",
+"low": 101,
+"high": 102,
+"root": 101,
+"cents": -5,
+"scale": 100,
+"loop": [
+77463,
+87855
+],
+"pan": -1,
+"quiet": 13.8,
+"attack": 2.501,
+"hold": 1.7603,
+"decay": 2.114,
+"sustain": 100.0,
+"release": 9.8094,
+"filter": 6237
+},
+{
+"file": "Piano_MF_F6_R_.ogg",
+"low": 101,
+"high": 102,
+"root": 101,
+"cents": -5,
+"scale": 100,
+"loop": [
+77463,
+87855
+],
+"pan": 1,
+"quiet": 13.8,
+"attack": 2.501,
+"hold": 1.7603,
+"decay": 2.114,
+"sustain": 100.0,
+"release": 9.8094,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G6_L_.ogg",
+"low": 103,
+"high": 104,
+"root": 103,
+"cents": -5,
+"scale": 100,
+"loop": [
+82353,
+102744
+],
+"pan": -1,
+"quiet": 13.200000000000001,
+"attack": 2.501,
+"hold": 1.8704,
+"decay": 1.4423,
+"sustain": 100.0,
+"release": 8.6989,
+"filter": 6237
+},
+{
+"file": "Piano_MF_G6_R_.ogg",
+"low": 103,
+"high": 104,
+"root": 103,
+"cents": -5,
+"scale": 100,
+"loop": [
+82353,
+102744
+],
+"pan": 1,
+"quiet": 13.200000000000001,
+"attack": 2.501,
+"hold": 1.8704,
+"decay": 1.4423,
+"sustain": 100.0,
+"release": 8.6989,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A6_L_.ogg",
+"low": 105,
+"high": 106,
+"root": 105,
+"cents": -5,
+"scale": 100,
+"loop": [
+88602,
+102814
+],
+"pan": -1,
+"quiet": 13.8,
+"attack": 2.501,
+"hold": 2.0104,
+"decay": 1.4004,
+"sustain": 100.0,
+"release": 7.5904,
+"filter": 6237
+},
+{
+"file": "Piano_MF_A6_R_.ogg",
+"low": 105,
+"high": 106,
+"root": 105,
+"cents": -5,
+"scale": 100,
+"loop": [
+88602,
+102814
+],
+"pan": 1,
+"quiet": 13.8,
+"attack": 2.501,
+"hold": 2.0104,
+"decay": 1.4004,
+"sustain": 100.0,
+"release": 7.5904,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B6_L_.ogg",
+"low": 107,
+"high": 108,
+"root": 107,
+"cents": -5,
+"scale": 100,
+"loop": [
+91424,
+115677
+],
+"pan": -1,
+"quiet": 14.0,
+"attack": 2.501,
+"hold": 2.0705,
+"decay": 1.4004,
+"sustain": 100.0,
+"release": 6.5093,
+"filter": 6237
+},
+{
+"file": "Piano_MF_B6_R_.ogg",
+"low": 107,
+"high": 108,
+"root": 107,
+"cents": -5,
+"scale": 100,
+"loop": [
+91424,
+115677
+],
+"pan": 1,
+"quiet": 14.0,
+"attack": 2.501,
+"hold": 2.0705,
+"decay": 1.4004,
+"sustain": 100.0,
+"release": 6.5093,
+"filter": 6237
+}
+]

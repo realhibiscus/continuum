@@ -1,0 +1,1 @@
+{"version": "0.0.1", "configurations": [{"name": "continuum", "runtimeExecutable": ".venv/Scripts/python.exe", "runtimeArgs": ["-m", "continuum", "--no-window", "--try", "--port", "4180"], "port": 4180, "url": "http://127.0.0.1:4180"}]}

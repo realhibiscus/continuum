@@ -1,0 +1,282 @@
+[
+{
+"file": "Harp_A#1.ogg",
+"low": 0,
+"high": 39,
+"root": 34,
+"cents": 0,
+"scale": 100,
+"loop": [
+52377,
+53889
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 13.0035,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+},
+{
+"file": "Harp_G#2.ogg",
+"low": 40,
+"high": 46,
+"root": 44,
+"cents": 0,
+"scale": 100,
+"loop": [
+46854,
+48129
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 11.6992,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+},
+{
+"file": "Harp_C#3.ogg",
+"low": 47,
+"high": 50,
+"root": 49,
+"cents": 0,
+"scale": 100,
+"loop": [
+44187,
+44505
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 10.9031,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+},
+{
+"file": "Harp_F#3.ogg",
+"low": 51,
+"high": 55,
+"root": 54,
+"cents": 0,
+"scale": 100,
+"loop": [
+51328,
+52278
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 10.2024,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+},
+{
+"file": "Harp_G#3.ogg",
+"low": 56,
+"high": 59,
+"root": 56,
+"cents": 0,
+"scale": 100,
+"loop": [
+44800,
+45651
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 9.5027,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+},
+{
+"file": "Harp_C#4.ogg",
+"low": 60,
+"high": 62,
+"root": 61,
+"cents": 0,
+"scale": 100,
+"loop": [
+30340,
+30977
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 9.0005,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+},
+{
+"file": "Harp_D#4.ogg",
+"low": 63,
+"high": 65,
+"root": 63,
+"cents": 0,
+"scale": 100,
+"loop": [
+18560,
+18985
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 8.5002,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+},
+{
+"file": "Harp_G#4.ogg",
+"low": 66,
+"high": 68,
+"root": 68,
+"cents": 0,
+"scale": 100,
+"loop": [
+22767,
+23297
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 8.0,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+},
+{
+"file": "Harp_A#4.ogg",
+"low": 69,
+"high": 71,
+"root": 70,
+"cents": 0,
+"scale": 100,
+"loop": [
+25472,
+25851
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 7.4988,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+},
+{
+"file": "Harp_C#5.ogg",
+"low": 72,
+"high": 75,
+"root": 73,
+"cents": 0,
+"scale": 100,
+"loop": [
+22848,
+23246
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 7.0007,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+},
+{
+"file": "Harp_F#5.ogg",
+"low": 76,
+"high": 81,
+"root": 78,
+"cents": 0,
+"scale": 100,
+"loop": [
+18866,
+19105
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 6.5018,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+},
+{
+"file": "Harp_B5.ogg",
+"low": 82,
+"high": 98,
+"root": 83,
+"cents": 0,
+"scale": 100,
+"loop": [
+14176,
+14621
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 6.0002,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+},
+{
+"file": "Harp_D#7.ogg",
+"low": 99,
+"high": 101,
+"root": 99,
+"cents": 0,
+"scale": 100,
+"loop": [
+10894,
+11233
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 5.499,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+},
+{
+"file": "Harp_F#7.ogg",
+"low": 102,
+"high": 108,
+"root": 102,
+"cents": 0,
+"scale": 100,
+"loop": [
+8909,
+9264
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 4.9991,
+"sustain": 100.0,
+"release": 9.602,
+"filter": 11717
+}
+]

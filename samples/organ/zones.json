@@ -1,0 +1,275 @@
+[
+{
+"file": "Church_Organ_C1.ogg",
+"section": "church",
+"side": "M",
+"low": 0,
+"high": 36,
+"root": 36,
+"cents": 0,
+"loop": [
+24522,
+61248
+]
+},
+{
+"file": "Church_Organ_D1.ogg",
+"section": "church",
+"side": "M",
+"low": 37,
+"high": 39,
+"root": 39,
+"cents": 0,
+"loop": [
+43654,
+83215
+]
+},
+{
+"file": "Church_Organ_F1.ogg",
+"section": "church",
+"side": "M",
+"low": 40,
+"high": 42,
+"root": 42,
+"cents": 0,
+"loop": [
+46262,
+91741
+]
+},
+{
+"file": "Church_Organ_A1.ogg",
+"section": "church",
+"side": "M",
+"low": 43,
+"high": 45,
+"root": 45,
+"cents": 0,
+"loop": [
+31693,
+92224
+]
+},
+{
+"file": "Church_Organ_C2.ogg",
+"section": "church",
+"side": "M",
+"low": 46,
+"high": 48,
+"root": 48,
+"cents": 0,
+"loop": [
+57336,
+109969
+]
+},
+{
+"file": "Church_Organ_D2.ogg",
+"section": "church",
+"side": "M",
+"low": 49,
+"high": 51,
+"root": 51,
+"cents": 0,
+"loop": [
+47046,
+97886
+]
+},
+{
+"file": "Church_Organ_F2.ogg",
+"section": "church",
+"side": "M",
+"low": 52,
+"high": 54,
+"root": 54,
+"cents": 0,
+"loop": [
+30714,
+93569
+]
+},
+{
+"file": "Church_Organ_A2.ogg",
+"section": "church",
+"side": "M",
+"low": 55,
+"high": 57,
+"root": 57,
+"cents": 0,
+"loop": [
+48853,
+91800
+]
+},
+{
+"file": "Church_Organ_C3.ogg",
+"section": "church",
+"side": "M",
+"low": 58,
+"high": 60,
+"root": 60,
+"cents": 0,
+"loop": [
+45472,
+90380
+]
+},
+{
+"file": "Church_Organ_D3.ogg",
+"section": "church",
+"side": "M",
+"low": 61,
+"high": 63,
+"root": 63,
+"cents": 0,
+"loop": [
+22722,
+69120
+]
+},
+{
+"file": "Church_Organ_F3.ogg",
+"section": "church",
+"side": "M",
+"low": 64,
+"high": 66,
+"root": 66,
+"cents": 0,
+"loop": [
+21118,
+55305
+]
+},
+{
+"file": "Church_Organ_A3.ogg",
+"section": "church",
+"side": "M",
+"low": 67,
+"high": 69,
+"root": 69,
+"cents": 0,
+"loop": [
+47913,
+78779
+]
+},
+{
+"file": "Church_Organ_C4.ogg",
+"section": "church",
+"side": "M",
+"low": 70,
+"high": 72,
+"root": 72,
+"cents": 0,
+"loop": [
+13747,
+57984
+]
+},
+{
+"file": "Church_Organ_D4.ogg",
+"section": "church",
+"side": "M",
+"low": 73,
+"high": 75,
+"root": 75,
+"cents": 0,
+"loop": [
+34925,
+62419
+]
+},
+{
+"file": "Church_Organ_F4.ogg",
+"section": "church",
+"side": "M",
+"low": 76,
+"high": 78,
+"root": 78,
+"cents": 0,
+"loop": [
+27869,
+61623
+]
+},
+{
+"file": "Church_Organ_A4.ogg",
+"section": "church",
+"side": "M",
+"low": 79,
+"high": 81,
+"root": 81,
+"cents": 0,
+"loop": [
+26065,
+63168
+]
+},
+{
+"file": "Church_Organ_C5.ogg",
+"section": "church",
+"side": "M",
+"low": 82,
+"high": 84,
+"root": 84,
+"cents": 0,
+"loop": [
+13633,
+54976
+]
+},
+{
+"file": "Church_Organ_D5.ogg",
+"section": "church",
+"side": "M",
+"low": 85,
+"high": 87,
+"root": 87,
+"cents": 0,
+"loop": [
+31911,
+71007
+]
+},
+{
+"file": "Church_Organ_F5.ogg",
+"section": "church",
+"side": "M",
+"low": 88,
+"high": 90,
+"root": 90,
+"cents": 0,
+"loop": [
+15110,
+42911
+]
+},
+{
+"file": "Church_Organ_A5.ogg",
+"section": "church",
+"side": "M",
+"low": 91,
+"high": 93,
+"root": 93,
+"cents": 0,
+"loop": [
+14156,
+70007
+]
+},
+{
+"file": "Church_Organ_C6.ogg",
+"section": "church",
+"side": "M",
+"low": 94,
+"high": 96,
+"root": 96,
+"cents": 0,
+"loop": [
+17894,
+51289
+]
+}
+]

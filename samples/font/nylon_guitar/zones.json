@@ -1,0 +1,222 @@
+[
+{
+"file": "Nylon_E3.ogg",
+"low": 0,
+"high": 43,
+"root": 40,
+"cents": -5,
+"scale": 100,
+"loop": [
+192810,
+193345
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 1.0,
+"decay": 44.9942,
+"sustain": 100.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Nylon_A3.ogg",
+"low": 44,
+"high": 48,
+"root": 45,
+"cents": 6,
+"scale": 100,
+"loop": [
+141308,
+141711
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 1.0,
+"decay": 42.0053,
+"sustain": 100.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Nylon_D4.ogg",
+"low": 49,
+"high": 53,
+"root": 50,
+"cents": 0,
+"scale": 100,
+"loop": [
+198834,
+200036
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 1.0,
+"decay": 38.9891,
+"sustain": 100.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Nylon_G4.ogg",
+"low": 54,
+"high": 58,
+"root": 55,
+"cents": 12,
+"scale": 100,
+"loop": [
+87577,
+88257
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 1.0,
+"decay": 36.9926,
+"sustain": 100.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Nylon_B4.ogg",
+"low": 59,
+"high": 62,
+"root": 59,
+"cents": -3,
+"scale": 100,
+"loop": [
+62185,
+62542
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 1.0,
+"decay": 34.9972,
+"sustain": 100.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Nylon_E5.ogg",
+"low": 63,
+"high": 67,
+"root": 64,
+"cents": 2,
+"scale": 100,
+"loop": [
+39342,
+39879
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 1.0,
+"decay": 32.0,
+"sustain": 100.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Nylon_A5.ogg",
+"low": 68,
+"high": 70,
+"root": 69,
+"cents": -8,
+"scale": 100,
+"loop": [
+36509,
+37008
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.699,
+"decay": 22.9964,
+"sustain": 100.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Nylon_B6.ogg",
+"low": 71,
+"high": 75,
+"root": 71,
+"cents": -10,
+"scale": 100,
+"loop": [
+26621,
+27065
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.699,
+"decay": 18.0009,
+"sustain": 100.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Nylon_E6.ogg",
+"low": 76,
+"high": 78,
+"root": 76,
+"cents": -13,
+"scale": 100,
+"loop": [
+30993,
+31458
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.5,
+"decay": 8.0,
+"sustain": 100.0,
+"release": 0.6001,
+"filter": 12762
+},
+{
+"file": "Extension.ogg",
+"low": 84,
+"high": 127,
+"root": 84,
+"cents": -13,
+"scale": 100,
+"loop": [
+19524,
+19817
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.2,
+"decay": 6.0002,
+"sustain": 100.0,
+"release": 0.6001,
+"filter": 11690
+},
+{
+"file": "Nylon_E6.ogg",
+"low": 79,
+"high": 83,
+"root": 76,
+"cents": -13,
+"scale": 100,
+"loop": [
+30993,
+31458
+],
+"pan": 0.0,
+"quiet": 4.0,
+"attack": 0.001,
+"hold": 0.5,
+"decay": 8.0,
+"sustain": 100.0,
+"release": 0.6001,
+"filter": 11690
+}
+]

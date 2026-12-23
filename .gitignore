@@ -1,0 +1,7 @@
+out/
+songs/
+.venv/
+.cache/
+__pycache__/
+/ambience/
+settings.json

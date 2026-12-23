@@ -1,0 +1,282 @@
+[
+{
+"file": "Violin_G#4.ogg",
+"low": 0,
+"high": 58,
+"root": 56,
+"cents": 15,
+"scale": 100,
+"loop": [
+55974,
+64117
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Violin_B4.ogg",
+"low": 59,
+"high": 61,
+"root": 59,
+"cents": 12,
+"scale": 100,
+"loop": [
+35549,
+43312
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Violin_D5.ogg",
+"low": 62,
+"high": 64,
+"root": 62,
+"cents": -3,
+"scale": 100,
+"loop": [
+32545,
+41095
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Violin_F5.ogg",
+"low": 65,
+"high": 67,
+"root": 65,
+"cents": 0,
+"scale": 100,
+"loop": [
+50770,
+59099
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Violin_G#5.ogg",
+"low": 68,
+"high": 71,
+"root": 68,
+"cents": -5,
+"scale": 100,
+"loop": [
+48995,
+56729
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Violin_D6.ogg",
+"low": 72,
+"high": 74,
+"root": 74,
+"cents": -2,
+"scale": 100,
+"loop": [
+67663,
+75312
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Violin_F6.ogg",
+"low": 75,
+"high": 77,
+"root": 77,
+"cents": -3,
+"scale": 100,
+"loop": [
+43991,
+52239
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Violin_G#6.ogg",
+"low": 78,
+"high": 80,
+"root": 80,
+"cents": 4,
+"scale": 100,
+"loop": [
+43283,
+50984
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Violin_B6.ogg",
+"low": 81,
+"high": 83,
+"root": 83,
+"cents": 5,
+"scale": 100,
+"loop": [
+58442,
+66326
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Violin_D7.ogg",
+"low": 84,
+"high": 86,
+"root": 86,
+"cents": -14,
+"scale": 100,
+"loop": [
+57623,
+65394
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Violin_F7.ogg",
+"low": 87,
+"high": 89,
+"root": 89,
+"cents": -9,
+"scale": 100,
+"loop": [
+50678,
+58339
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Violin_G#7.ogg",
+"low": 90,
+"high": 93,
+"root": 92,
+"cents": -12,
+"scale": 100,
+"loop": [
+42302,
+50100
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Violin_B7.ogg",
+"low": 94,
+"high": 96,
+"root": 95,
+"cents": 33,
+"scale": 100,
+"loop": [
+36584,
+44366
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+},
+{
+"file": "Violin_D8.ogg",
+"low": 97,
+"high": 108,
+"root": 98,
+"cents": 0,
+"scale": 100,
+"loop": [
+25376,
+33537
+],
+"pan": 0.0,
+"quiet": 3.6,
+"attack": 0.001,
+"hold": 0.001,
+"decay": 0.001,
+"sustain": 0.0,
+"release": 0.6001,
+"filter": 13500
+}
+]

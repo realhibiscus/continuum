@@ -1,0 +1,162 @@
+[
+{
+"file": "Celesta_C4.ogg",
+"low": 60,
+"high": 65,
+"root": 60,
+"cents": 0,
+"scale": 100,
+"loop": [
+19225,
+19562
+],
+"pan": 0.0,
+"quiet": 5.6000000000000005,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 5.499,
+"sustain": 100.0,
+"release": 1.7502,
+"filter": 13500
+},
+{
+"file": "Celesta_C5.ogg",
+"low": 72,
+"high": 77,
+"root": 72,
+"cents": 0,
+"scale": 100,
+"loop": [
+22571,
+23245
+],
+"pan": 0.0,
+"quiet": 5.6000000000000005,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 4.6001,
+"sustain": 100.0,
+"release": 1.7502,
+"filter": 13500
+},
+{
+"file": "Celesta_C6.ogg",
+"low": 84,
+"high": 89,
+"root": 84,
+"cents": 0,
+"scale": 100,
+"loop": [
+19665,
+20126
+],
+"pan": 0.0,
+"quiet": 5.6000000000000005,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 3.5004,
+"sustain": 100.0,
+"release": 1.7502,
+"filter": 13500
+},
+{
+"file": "Celesta_C7.ogg",
+"low": 96,
+"high": 108,
+"root": 96,
+"cents": 0,
+"scale": 100,
+"loop": [
+11684,
+11705
+],
+"pan": 0.0,
+"quiet": 5.6000000000000005,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 2.4995,
+"sustain": 100.0,
+"release": 1.7502,
+"filter": 13500
+},
+{
+"file": "Celesta_F#3.ogg",
+"low": 0,
+"high": 59,
+"root": 54,
+"cents": 0,
+"scale": 100,
+"loop": [
+25359,
+26312
+],
+"pan": 0.0,
+"quiet": 5.6000000000000005,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 6.0002,
+"sustain": 100.0,
+"release": 1.7502,
+"filter": 13500
+},
+{
+"file": "Celesta_F#4.ogg",
+"low": 66,
+"high": 71,
+"root": 66,
+"cents": 0,
+"scale": 100,
+"loop": [
+24481,
+24958
+],
+"pan": 0.0,
+"quiet": 5.6000000000000005,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 4.9991,
+"sustain": 100.0,
+"release": 1.7502,
+"filter": 13500
+},
+{
+"file": "Celesta_F#5.ogg",
+"low": 78,
+"high": 83,
+"root": 78,
+"cents": 0,
+"scale": 100,
+"loop": [
+21396,
+21873
+],
+"pan": 0.0,
+"quiet": 5.6000000000000005,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 4.0,
+"sustain": 100.0,
+"release": 1.7502,
+"filter": 13500
+},
+{
+"file": "Celesta_F#6.ogg",
+"low": 90,
+"high": 95,
+"root": 90,
+"cents": 0,
+"scale": 100,
+"loop": [
+9497,
+9884
+],
+"pan": 0.0,
+"quiet": 5.6000000000000005,
+"attack": 0.001,
+"hold": 0.1,
+"decay": 3.0001,
+"sustain": 100.0,
+"release": 1.7502,
+"filter": 13500
+}
+]

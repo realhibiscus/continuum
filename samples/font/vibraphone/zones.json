@@ -1,0 +1,262 @@
+[
+{
+"file": "Vibraphone_B8.ogg",
+"low": 104,
+"high": 108,
+"root": 107,
+"cents": 0,
+"scale": 100,
+"loop": [
+5894,
+6005
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.0078,
+"hold": 0.001,
+"decay": 1.5,
+"sustain": 100.0,
+"release": 1.0,
+"filter": 8637
+},
+{
+"file": "Vibraphone_G8.ogg",
+"low": 100,
+"high": 103,
+"root": 103,
+"cents": 0,
+"scale": 100,
+"loop": [
+4954,
+4968
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.0078,
+"hold": 0.001,
+"decay": 1.8004,
+"sustain": 100.0,
+"release": 1.0,
+"filter": 8637
+},
+{
+"file": "Vibraphone_D#8.ogg",
+"low": 97,
+"high": 99,
+"root": 99,
+"cents": 0,
+"scale": 100,
+"loop": [
+5202,
+5343
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.0078,
+"hold": 0.001,
+"decay": 2.0994,
+"sustain": 100.0,
+"release": 1.0,
+"filter": 8637
+},
+{
+"file": "Vibraphone_C8.ogg",
+"low": 95,
+"high": 96,
+"root": 96,
+"cents": 0,
+"scale": 100,
+"loop": [
+4658,
+5079
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.0078,
+"hold": 0.001,
+"decay": 2.7007,
+"sustain": 100.0,
+"release": 1.0,
+"filter": 8637
+},
+{
+"file": "Vibraphone_A#7.ogg",
+"low": 89,
+"high": 94,
+"root": 94,
+"cents": 0,
+"scale": 100,
+"loop": [
+5096,
+5238
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.0078,
+"hold": 0.001,
+"decay": 3.0001,
+"sustain": 100.0,
+"release": 1.0,
+"filter": 8637
+},
+{
+"file": "Vibraphone_E7.ogg",
+"low": 86,
+"high": 88,
+"root": 88,
+"cents": 0,
+"scale": 100,
+"loop": [
+4649,
+4716
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.0078,
+"hold": 0.001,
+"decay": 3.6008,
+"sustain": 100.0,
+"release": 1.0,
+"filter": 8637
+},
+{
+"file": "Vibraphone_C#7.ogg",
+"low": 82,
+"high": 85,
+"root": 85,
+"cents": 0,
+"scale": 100,
+"loop": [
+5155,
+5314
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.0078,
+"hold": 0.001,
+"decay": 4.0,
+"sustain": 100.0,
+"release": 1.0,
+"filter": 8637
+},
+{
+"file": "Vibraphone_A6.ogg",
+"low": 79,
+"high": 81,
+"root": 81,
+"cents": 0,
+"scale": 100,
+"loop": [
+4376,
+4627
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.0078,
+"hold": 0.001,
+"decay": 4.5002,
+"sustain": 100.0,
+"release": 1.0,
+"filter": 8637
+},
+{
+"file": "Vibraphone_F#6.ogg",
+"low": 72,
+"high": 78,
+"root": 78,
+"cents": 0,
+"scale": 100,
+"loop": [
+6006,
+6125
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.0078,
+"hold": 0.001,
+"decay": 5.499,
+"sustain": 100.0,
+"release": 1.0,
+"filter": 8637
+},
+{
+"file": "Vibraphone_B5.ogg",
+"low": 67,
+"high": 71,
+"root": 71,
+"cents": 0,
+"scale": 100,
+"loop": [
+6939,
+7028
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.0078,
+"hold": 0.001,
+"decay": 5.9005,
+"sustain": 100.0,
+"release": 1.0,
+"filter": 8637
+},
+{
+"file": "Vibraphone_F#5.ogg",
+"low": 64,
+"high": 66,
+"root": 66,
+"cents": 0,
+"scale": 100,
+"loop": [
+9361,
+9600
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.0078,
+"hold": 0.001,
+"decay": 6.2985,
+"sustain": 100.0,
+"release": 1.0,
+"filter": 8637
+},
+{
+"file": "Vibraphone_D#5.ogg",
+"low": 58,
+"high": 63,
+"root": 63,
+"cents": 0,
+"scale": 100,
+"loop": [
+8998,
+9423
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.0078,
+"hold": 0.001,
+"decay": 7.0007,
+"sustain": 100.0,
+"release": 1.0,
+"filter": 8637
+},
+{
+"file": "Vibraphone_A4.ogg",
+"low": 0,
+"high": 57,
+"root": 57,
+"cents": 0,
+"scale": 100,
+"loop": [
+14677,
+17684
+],
+"pan": 0.0,
+"quiet": 2.0,
+"attack": 0.0078,
+"hold": 0.001,
+"decay": 7.5991,
+"sustain": 100.0,
+"release": 1.0,
+"filter": 8637
+}
+]
